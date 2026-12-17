@@ -1,0 +1,16 @@
+# Local caches and Blender recovery files
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend@
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
+# Local analysis, studio renders and machine-specific output
+analysis/scratch-results/
+scratch-results/
+renders/
+*.gcode
+*.bgcode
+*.gco
