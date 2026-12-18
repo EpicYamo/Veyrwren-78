@@ -34,7 +34,7 @@ The last columns give isolated dry-slice grams and layer / brim in mm. These set
 | [P09](stl/pla/P09-battery-rail.stl) | Battery rail | T03 | PLA | 167.8 × 44.0 × 5.2 | 8.94 | 0.20 / 0 |
 | [P10a](stl/pla/P10a-long-battery-front-stop.stl) | Long battery front stop | T02 | PLA | 4.0 × 32.0 × 5.3 | 0.75 | 0.20 / 3 |
 | [P10b](stl/pla/P10b-long-battery-rear-stop.stl) | Long battery rear stop | T02 | PLA | 4.0 × 32.0 × 5.3 | 0.75 | 0.20 / 3 |
-| [P11](stl/pla/P11-sliding-service-hatch.stl) | Sliding service hatch | T01 | PLA | 60.7 × 60.0 × 181.6 | 21.02 | 0.24 / 15 |
+| [P11](stl/pla/P11-sliding-service-hatch.stl) | Sliding service hatch | T01 | PLA | 60.7 × 60.0 × 181.6 | 21.01 | 0.24 / 15 |
 | [P12](stl/pla/P12-receiver-hatch-and-antenna-exit.stl) | Receiver hatch and antenna exit | T02 | PLA | 18.4 × 60.0 × 51.0 | 3.71 | 0.20 / 7 |
 | [P13](stl/pla/P13-flexible-hatch-pin.stl) | Flexible hatch pin | T03 | PLA | 8.4 × 66.6 × 3.0 | 0.88 | 0.20 / 3 |
 | [P14](stl/pla/P14-vented-tail-cone.stl) | Vented tail cone | T02 | PLA | 38.0 × 60.0 × 41.0 | 8.16 | 0.20 / 5 |
@@ -49,7 +49,7 @@ The last columns give isolated dry-slice grams and layer / brim in mm. These set
 | [P19R](stl/pla/P19R-control-horn-right.stl) | Control horn right | T02 | PLA | 23.7 × 19.4 × 5.7 | 0.45 | 0.20 / 0 |
 | [P20](stl/pla/P20-skid-cross-brace.stl) | Skid cross brace | T03 / T00 | PLA | 70.7 × 8.4 × 2.4 | 1.01 | 0.20 / 0 |
 | [P21](stl/pla/P21-skid-retaining-pin.stl) | Skid retaining pin | T03 / T00 | PLA | 50.2 × 7.8 × 2.8 | 0.58 | 0.20 / 3 |
-| [PT01](stl/pan-tilt/PT01-reinforced-service-hatch.stl) | Reinforced service hatch | PT-A | PLA | 60.7 × 60.0 × 181.6 | 21.86 | 0.24 / 15 |
+| [PT01](stl/pan-tilt/PT01-reinforced-service-hatch.stl) | Reinforced service hatch | PT-A | PLA | 60.7 × 60.0 × 181.6 | 21.85 | 0.24 / 15 |
 | [PT02](stl/pan-tilt/PT02-pan-servo-mount.stl) | Pan servo mount | PT-B | PLA | 46.4 × 32.4 × 18.3 | 5.50 | 0.20 / 4 |
 | [PT03](stl/pan-tilt/PT03-pan-platform-and-tilt-mount.stl) | Pan platform and tilt mount | PT-B | PLA | 40.2 × 34.1 × 24.5 | 4.67 | 0.20 / 4 |
 | [PT04](stl/pan-tilt/PT04-camera-cradle.stl) | Camera cradle | PT-B | PLA | 27.4 × 24.2 × 15.9 | 2.06 | 0.20 / 4 |
