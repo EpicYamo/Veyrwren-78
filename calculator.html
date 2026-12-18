@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veyrwren 78 · Workshop calculator</title>
+<style>
+:root{--navy:#102b41;--body:#19394e;--sub:#476276;--line:#cbdbe2;--ice:#eff5f7;--teal:#005d6b;--orange:#ff8554;--rust:#97360f;--paper:#fff}*{box-sizing:border-box}body{margin:0;background:var(--ice);font:16px/1.5 "Segoe UI",Arial,sans-serif;color:var(--body);font-variant-numeric:tabular-nums}main,header>div,nav>div,footer{max-width:1160px;padding:0 28px;margin:auto}header{background:var(--navy);color:white}header>div{display:flex;align-items:center;justify-content:space-between;gap:22px;padding-block:24px}header svg{width:41px;margin-right:10px;vertical-align:middle}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,4vw,37px);line-height:1.2;letter-spacing:-.04em}h1 span{color:var(--orange)}header p{color:#c3d9e4;font-size:14px;margin-top:6px}a{color:var(--teal);text-underline-offset:3px}header a{color:white;font-weight:600}nav{background:white;border-bottom:1px solid var(--line)}nav>div{display:flex;gap:12px 28px;flex-wrap:wrap}button,input,select{font:inherit}button{cursor:pointer;min-height:42px;color:var(--teal);background:white;border-radius:6px;border:1px solid #94aebb;padding:8px 14px;font-weight:650}button:hover{background:var(--ice)}nav button{color:var(--sub);border:none;border-radius:0;border-bottom:3px solid transparent;padding:16px 2px 13px}nav button[aria-pressed=true]{border-bottom-color:#df602b;color:var(--navy)}main{padding-block:26px}section[hidden]{display:none}h2{font-size:25px;line-height:1.2;letter-spacing:-.025em;color:var(--navy)}h3{font-size:18px;color:var(--navy);line-height:1.25;margin-bottom:10px}.eyebrow{font:bold 12px Consolas,monospace;color:var(--teal);text-transform:uppercase;letter-spacing:.07em;margin-bottom:7px}.layout{display:grid;grid-template-columns:minmax(270px,4fr) minmax(0,6fr);gap:20px;align-items:start}.box{padding:24px;background:white;border:1px solid var(--line);border-radius:12px;margin-bottom:18px;min-width:0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px 15px;margin-top:18px}.fields label,label{font-weight:600;font-size:14px;display:block;min-width:0}.wide{grid-column:1/-1}select,input{width:100%;min-width:0;margin:5px 0 0;height:42px;border-radius:6px;border:1px solid #9eb7c3;background:#fcfeff;color:var(--navy);padding:6px 9px;font-weight:500;font-size:16px}input[type=range]{padding:0;accent-color:var(--teal);height:30px}input:invalid{border-color:#b24115;background:#fff5eb}summary{font-weight:650;color:var(--teal);cursor:pointer;margin:6px 0}.help,small,footer{color:var(--sub);font-size:14px}.help{margin-top:12px}p+p{margin-top:8px}.note{background:#e7f3f4;padding:14px 16px;border-left:4px solid var(--teal);margin-top:17px;color:#114854;font-size:15px}.warn{background:#fff0e6;color:#80310e;border-color:#d9632e}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}.stats div{border-top:1px solid var(--line);padding:11px 0}.stats span{display:block;color:var(--sub);font-weight:600;font-size:13px}.stats strong{display:block;color:var(--navy);font-size:clamp(21px,2.3vw,29px);line-height:1.25;letter-spacing:-.035em}.spread{display:flex;align-items:baseline;gap:12px;justify-content:space-between;flex-wrap:wrap}.spread output{font-size:16px;font-weight:650;color:var(--teal)}.station{display:grid;grid-template-columns:repeat(auto-fit,minmax(30px,1fr));gap:4px;margin:7px 0}.station button{padding:3px 0;font-size:14px}.station button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}figure{margin:14px 0 0}figure svg,figure img,.wideimg{width:100%;height:auto;display:block}.wideimg{border-radius:8px}table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}th,td{text-align:right;border-bottom:1px solid var(--line);padding:8px 4px}td:first-child,th:first-child{text-align:left}th{font-size:13px;color:var(--sub);font-weight:650}td input{max-width:100px;height:36px;margin:0}table tr.active{font-weight:700;background:#e7f3f4}hr{border:none;border-top:1px solid var(--line);margin:19px 0}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.mainbutton{background:var(--teal);color:white;border-color:var(--teal)}.mainbutton:hover{background:var(--navy)}.bottom{border-top:1px solid var(--line);padding-block:18px 34px}.scroll{overflow-x:auto}.stack{min-width:0}.bar{background:#dce7eb;height:8px;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}.bar i.mark{background:#c96032}.off{display:none!important}#errors{margin-bottom:16px}details+.help{margin-top:13px}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.box{padding:20px}main,header>div,nav>div,footer{padding-inline:18px}header>div{flex-wrap:wrap;gap:10px}nav>div{gap:0 18px}nav button{font-size:14px;padding-block:11px}.fields{gap:12px}.stats strong{font-size:23px}.stats{gap:10px}.box{margin-bottom:12px}.layout{gap:0}}
+@media(max-width:510px){.stats{grid-template-columns:repeat(2,1fr)}header p{font-size:13px}main,header>div,nav>div,footer{padding-inline:12px}main{padding-block:16px}.box{padding:16px;border-radius:8px}.station{grid-template-columns:repeat(6,1fr);gap:5px}.fields{grid-template-columns:1fr}.station button{min-height:42px}.stats div{padding-block:6px}th,td{font-size:13px}td input{padding-inline:4px}h2{font-size:22px}nav>div{gap:0 14px}.spread{gap:4px}.box p{overflow-wrap:anywhere}}
+@media print{nav,.actions,button#reset{display:none}body{background:white;font-size:11pt}.box{break-inside:avoid}.layout{display:block}header,header p,header a{background:white;color:#111}details[open]{display:block}}
+</style></head>
+<body>
+<header><div><div><h1><svg aria-hidden="true" viewBox="0 0 56 30"><path fill="#ff8554" d="M1 2L28 18L55 2L50 15L28 28L6 15Z"/></svg>VEYRWREN <span>78</span></h1><p>Workshop calculator &nbsp; / &nbsp; Analog flying wing &nbsp; / &nbsp; Prototype</p></div><a href="docs/Build-Guide.pdf">Open build guide</a></div></header>
+<nav aria-label="Workshop tools"><div>
+<button data-panel="balance" aria-pressed="true">Balance</button><button data-panel="wing" aria-pressed="false">Wing loads</button><button data-panel="ground" aria-pressed="false">Ground clearance</button><button data-panel="cost" aria-pressed="false">Print budget</button><button data-panel="power" aria-pressed="false">Propeller data</button></div></nav>
+<main>
+<noscript>This offline calculator requires JavaScript. See data/balance.csv and the PDF for static tables.</noscript>
+<div role="alert" class="note warn" hidden id="errors"></div>
+<section id="balance"><div class="layout"><div class="stack">
+<div class="box"><div class="spread"><h2>Aircraft setup</h2><button id="reset">Reset</button></div>
+<div class="fields">
+<label class="wide">Camera<select id="camera"><option value="fixed">Protected nose</option><option value="pt">Pan and tilt · two extra SG90s</option></select></label>
+<label>3S battery<select id="pack"><option>1800</option><option>850</option></select></label>
+<label>Pack mass (g)<input id="packmass" type="number" min="1" max="700" step="any" value="155" required></label>
+<label class="wide">Flight servos<select id="servo"><option value="9">SG90 · 9 g each</option><option value="13.4">MG90S · 13.4 g each</option></select></label>
+<label>Skid pair<select id="gear"><option value="low">Low · T08</option><option value="tall">Tall · T08B</option></select></label>
+<label>Receiver<select id="rx"><option value="rear">Rear</option><option value="front">Front · A10</option></select></label>
+<label>Motor mass (g)<input type="number" id="motor" min="1" max="180" step="any" value="30" required></label>
+<label>Foam (g/cm³)<input type="number" id="rho" min=".3" max="1.3" step=".01" value=".80" required></label>
+<label class="wide">Carbon tube · OD × ID × length (mm)<select id="tube"><option value="0">No tube · keep P03 and P04</option><option value="3">5 × 3 × 350 · 6.60 g</option><option value="4">5 × 4 × 350 · 3.71 g</option></select></label>
+</div>
+<p class="help">Changing the pack resets its reference mass and receiver position. Foam density is an estimate independent of slicer flow. Set measured masses below.</p>
+<hr><details><summary>Controller, regulator and battery offset</summary><div class="fields">
+<label>Controller (g)<input type="number" id="fc" value="0" min="0" max="300" step="any" required></label><label>Controller X (mm)<input type="number" id="fx" value="134" min="-10" max="380" step="any" required></label>
+<label>Regulator (g)<input type="number" id="bec" value="0" min="0" max="200" step="any" required></label><label>Regulator X (mm)<input type="number" id="bx" value="145" min="-10" max="380" step="any" required></label>
+<label class="wide">Pack CG offset from centre, aft positive (mm)<input type="number" id="shift" value="0" min="-55" max="55" step="any" required></label></div>
+<p class="help">Use zero for equipment already counted in another group. The calculator checks moments only. Check physical fit separately.</p></details>
+</div>
+<div class="box"><details id="parts"><summary>Replace estimates with measured parts</summary><p class="help">Enter the total trimmed mass of each named group. Wing entries are for both sides together. A blank value follows the density estimate. A measured value stays fixed when density changes.</p><table><thead><tr><th>Group</th><th>Model g</th><th>Actual g</th></tr></thead><tbody id="massrows"></tbody></table><button id="clearweights">Clear measurements</button></details></div></div>
+<div class="stack"><div class="box">
+<p class="eyebrow">Target X182 · 90 mm aft of the root</p><h2 id="best">Select the battery position</h2>
+<div class="stats" aria-live="polite"><div><span>All-up mass</span><strong id="auw"></strong></div><div><span>CG from root</span><strong id="cg"></strong></div><div><span>Wing loading</span><strong id="wl"></strong></div></div>
+<figure><svg viewBox="0 0 386 148" role="img" aria-label="Battery on the fuselage X axis and calculated balance point">
+<rect x="1" y="1" width="384" height="146" rx="9" fill="#eef4f7"/>
+<path d="M19 58L57 44H245L302 58L325 65V84L262 93H53L19 85Z" fill="#a8c9d2" stroke="#3c657b"/>
+<rect id="packbar" x="79" y="51" width="105" height="35" rx="4" fill="#132e44"/>
+<g fill="#fff" font-family="Segoe UI,Arial" text-anchor="middle" font-size="11"><text x="129" id="packlabel" y="72">3S</text></g>
+<path d="M107 38V106" stroke="#476276" stroke-dasharray="3 2"/><path d="M197 34V108" stroke="#b13c12" stroke-width="1.8" stroke-dasharray="4 3"/>
+<g font-family="Segoe UI,Arial" font-size="11" fill="#19394e"><text x="16" y="19">NOSE</text><text x="107" y="31" text-anchor="middle">Root X92</text><text x="197" y="19" fill="#9b350e" text-anchor="middle">Target X182</text><text x="367" y="19" text-anchor="end">TAIL</text></g>
+<g id="cgpin"><path d="M-6 116L0 103L6 116Z" fill="#006171"/><text id="pintext" y="133" fill="#006171" font-size="12" font-weight="700" text-anchor="middle"></text></g>
+</svg></figure>
+<div class="spread"><h3>Detent from the nose</h3><output id="detent"></output></div><div id="stations" class="station"></div>
+<div class="actions"><button class="mainbutton" id="choose">Use nearest detent</button></div>
+<div class="note" id="travel" role="status"></div>
+<table><tbody id="results"></tbody></table><p class="help">Check both underside ridges at Y ±53 mm with all flight equipment installed. The digital estimate is only a starting position. Moving the battery forward decreases X.</p></div>
+<div class="box"><h3>Use an actual balance reading</h3><label>Measured CG from root at the selected detent (mm)<input id="measured" type="number" step="any" min="0" max="240" placeholder="Optional"></label><p class="help" id="move">Enter a measured value to estimate the correction.</p></div></div></div></section>
+
+<section id="wing" hidden><div class="layout">
+<div class="stack"><div class="box"><p class="eyebrow">Symmetric static bending</p><h2>Reference wing study</h2>
+<p class="help">This tab compares fixed simulation cases. It always starts at 536.92 g before the selected tube. Edits in Balance do not change the simulated aircraft.</p>
+<div class="fields"><label class="wide">Material and lift case<select id="pattern"><option value="normal-vlm">Reference lift and stiffness</option><option value="compliant-vlm">Thin, compliant print</option><option value="normal-uniform_no_relief">Uniform lift, no inertia relief</option><option value="compliant-uniform_no_relief">Thin, compliant, uniform, no relief</option><option value="normal-keys_only">No face bonds, sleeves still engaged</option><option value="compliant-keys_uniform_no_relief">Compliant, keys only, uniform, no relief</option><option value="normal-moving_camera">Moving camera · 574.56 g</option><option value="compliant-moving_camera">Moving camera · compliant print</option></select></label></div>
+<div class="spread" style="margin-top:20px"><label for="g">Equivalent load factor</label><output id="gval"></output></div><input type="range" id="g" min=".5" max="4" step=".1" value="1">
+<p class="help">The compliant case assumes a 0.40 mm wall, 450 MPa effective foam modulus, 1,650 MPa PLA and one quarter of nominal joint stiffness.</p>
+</div><div class="box"><img class="wideimg" src="docs/images/root-cells.png" alt="Root cell cross section"><p class="help">P03 and P04 are required with every option. A tube ends 4 mm before the outer seam.</p></div></div>
+<div class="box"><h2>Compare the tube options</h2><div class="stats"><div><span>Lift without tube</span><strong id="lift"></strong></div><div><span>Per wing</span><strong id="perwing"></strong></div><div><span>No-tube tip</span><strong id="tip"></strong></div></div>
+<h3>Tip displacement</h3><div id="barspace"></div>
+<div id="flags" role="status" class="note"></div>
+<div class="scroll"><table><thead><tr><th>Tube</th><th>AUW g</th><th>P03 MPa</th><th>Warning g</th></tr></thead><tbody id="loads"></tbody></table></div>
+<p class="help">The local warning compares compressive strain to an ideal flat plate. It cannot predict joint fracture or an allowable flight load. Bars use linear extrapolation even after the warning. No torque, impact, heat, fatigue or actual bond strength is included.</p>
+<p class="help"><a href="analysis/METHODS.md">Assumptions and methods</a> · <a href="analysis/results/lift-bands.csv">Reference load distribution</a></p></div></div></section>
+<section id="ground" hidden><div class="layout">
+<div class="box"><p class="eyebrow">Rigid contact · zero roll</p><h2>Landing geometry</h2>
+<div class="fields"><label>Skid pair<select id="ggear"><option value="low">Low · T08</option><option value="tall">Tall · T08B</option></select></label><label>Prop diameter<select id="diam"><option value="5">5 inches</option><option value="6">6 inches</option></select></label>
+<div class="wide"><div class="spread"><label for="pitch">Nose-up pitch</label><output id="pitchval"></output></div><input type="range" id="pitch" value="0" min="-8" max="15" step=".5"></div>
+<div class="wide"><div class="spread"><label for="sink">Skid sink</label><output id="sinkval"></output></div><input type="range" id="sink" min="0" max="20" value="0" step=".5"></div></div>
+<p class="help">The skid choice is shared with Balance and Print budget. The simulated disk covers X315.9 to X348. The orange band marks the chosen propeller envelope.</p></div>
+<div class="box"><h2 id="gap"></h2><figure><svg viewBox="-22 -98 416 247" role="img" aria-label="Side view of the selected skid height, propeller envelope and ground">
+<path fill="#eaf1f5" d="M-22 -98H394V149H-22Z"/>
+<image id="side" href="docs/images/side-low.png" x="-16" y="-72.975" width="380" height="165.95"/>
+<rect id="disk" x="315.9" width="32.1" fill="#e25e2c" fill-opacity=".24" stroke="#a6390d" stroke-dasharray="3 2"/>
+<path id="soil" fill="#9bba9c" fill-opacity=".7" stroke="#284f31" stroke-width="1"/>
+<circle r="2.6" id="touch" fill="#005d6b"/>
+</svg></figure>
+<div role="status" id="groundnote" class="note"></div><p class="help">The taller set increases the braking moment about the assumed CG by about 19% for equal drag. Grass, uneven sink and blade flex can erase a positive clearance. Check the real aircraft unpowered and stop the motor before contact.</p>
+</div></div></section>
+<section id="cost" hidden><div class="layout"><div class="box"><p class="eyebrow">PrusaSlicer estimates</p><h2>Print budget</h2>
+<div class="fields"><label>Skids<select id="cgear"><option value="low">Low · T08</option><option value="tall">Tall · T08B</option></select></label><label>T04 and T05<select id="fast"><option value="">0.24 mm</option><option value="_fast">0.28 mm</option></select></label>
+<label>LW trial flow<select id="flow"><option value="">52%</option><option value="_dense">67%</option></select></label>
+<label>Include test set<select id="coupons"><option value="0">No</option><option value="1">T00 + G13 + G10</option></select></label>
+<label>PLA cost per kg<input type="number" id="pla" min="0" max="1000000" step="any" value="0" required></label><label>LW cost per kg<input type="number" id="lw" min="0" max="1000000" step="any" value="0" required></label>
+<label>Average printer W<input type="number" id="watts" min="0" max="3000" step="any" value="0" required></label><label>Cost per kWh<input type="number" id="energy" min="0" max="10000" step="any" value="0" required></label></div>
+<p class="help">Use one currency for all prices. Zero omits a cost. The camera upgrade adds PT-A and PT-B to the complete fixed-camera plates when selected in Balance. This retains P11 as a spare. Individual substitutions such as A06, A09, A10 and A08 are outside the plate estimate.</p></div>
+<div class="box"><h2 id="duration"></h2><div class="stats"><div><span>Standard PLA</span><strong id="std"></strong></div><div><span>Hyper LW-PLA</span><strong id="foam"></strong></div><div><span>Estimated cost</span><strong id="money"></strong></div></div>
+<div class="scroll"><table><thead><tr><th>Job</th><th>Filament</th><th>Grams</th><th>Time</th></tr></thead><tbody id="jobs"></tbody></table></div><p id="costnote" class="help"></p>
+<p class="help">Tests use the original lighter-flow coupon runs. Times exclude heat-up, handling and failed prints. Print mass is filament consumed including brims. Balance uses the mass that flies.</p></div></div></section>
+<section id="power" hidden><div class="layout"><div class="box"><p class="eyebrow">Illustrative APC data</p><h2>Propeller comparison</h2>
+<div class="fields"><label>Two-blade example<select id="prop"><option value="none">5040</option><option value="5x45E">5045</option><option value="5x5E" selected>5050</option><option value="6x4E">6040</option><option value="6x45E">6045</option></select></label>
+<label>Assumed RPM<select id="rpm"><option>16000</option><option>18000</option><option selected>20000</option><option>22000</option></select></label><label>Loaded voltage<input type="number" id="volts" value="10.8" min="1" max="12.6" step="any" required></label><label>Efficiency (%)<input type="number" id="eff" value="75" min="1" max="100" step="any" required></label></div>
+<p class="help">This tab uses the aircraft mass from Balance. It does not predict the speed a given 2204, 2205 or 2207 will reach. No inferred data are shown for a 5040.</p></div>
+<div class="box"><h2>At the specified speed</h2><div class="stats"><div><span>Static thrust</span><strong id="thrust"></strong></div><div><span>Shaft power</span><strong id="wat"></strong></div><div><span>Estimated current</span><strong id="amps"></strong></div></div><div id="ratio" class="note warn" role="status"></div><p class="help">Check manufacturer limits for the exact propeller, motor, ESC, BEC and pack. Current is shaft power divided by loaded voltage and assumed efficiency. The high load of a 6 inch propeller may exceed component limits.</p><p class="help"><a href="https://www.apcprop.com/performance-data-new/">APC data</a> · <a href="https://www.apcprop.com/technical-information/rpm-limits/">RPM limits</a></p></div></div></section>
+</main><footer class="bottom">Prototype · All calculations are local to this page. Record results before closing. <a href="docs/Build-Guide.pdf#page=32">Workshop record</a> · <a href="THIRD_PARTY.md">Sources</a> · <a href="LICENSE.md">Noncommercial license</a></footer>
+
+<script>
+'use strict';
+const D = {"groups": {"shell": {"label": "Nose, fuselage, hatch and locks", "m": 89.17594671673795, "x": 162.76594407575732, "show": true, "ids": ["P01", "P02", "P11", "P12", "P13", "P14", "P15", "P20", "P21"]}, "gear": {"label": "Low skid pair", "m": 15.527931619466823, "x": 145.34572961041894, "show": true, "ids": ["P05", "P06"]}, "beam": {"label": "Spar and joiners", "m": 17.991250304727508, "x": 198.91152637596272, "show": true, "ids": ["P03", "P04", "P16L", "P16R", "P17L", "P17R"]}, "tray": {"label": "Battery tray, VTX and ESC mounts", "m": 12.941458643949554, "x": 120.31802302752295, "show": true, "ids": ["P07", "P08", "P09"]}, "pstop": {"label": "Long pack stops", "m": 1.3410054387441253, "x": 141.0, "show": false, "ids": ["P10a", "P10b"]}, "servo_mount": {"label": "Servo cassettes and horns", "m": 6.680631596398547, "x": 248.40542953063328, "show": true, "ids": ["P18L", "P18R", "P19L", "P19R"]}, "inner": {"label": "Inboard panels", "m": 45.653716565864116, "x": 207.1877565733845, "show": true, "ids": ["W01L", "W01R"]}, "outer": {"label": "Outboard panels", "m": 33.73755561791077, "x": 249.3094838843607, "show": true, "ids": ["W02L", "W02R"]}, "surf": {"label": "Ribbed elevons", "m": 8.353536826228062, "x": 325.5861765459731, "show": true, "ids": ["W03L", "W03R"]}, "fin": {"label": "Vertical fins", "m": 7.088297525948066, "x": 328.42865823627005, "show": true, "ids": ["W04L", "W04R"]}, "camera": {"label": "Ratel 2 and screws", "m": 8.5, "x": 9.633233467656751, "show": true, "ids": ["H01a", "H01b", "H01c", "H01d"]}, "vtx": {"label": "Video transmitter and heat sink", "m": 8.0, "x": 73.0, "show": true, "ids": ["H02a", "H02b", "H02c"]}, "esc": {"label": "ESC and BEC", "m": 15.0, "x": 124.0, "show": true, "ids": ["H03"]}, "rx": {"label": "Receiver", "m": 5.0, "x": 249.0, "show": true, "ids": ["H04"]}, "battery": {"label": "Battery pack", "m": 155.0, "x": 141.0, "show": false, "ids": ["H05a", "H05b", "H05c"]}, "motor": {"label": "Motor, shaft and nut", "m": 30.0, "x": 319.85354677024446, "show": true, "ids": ["H06a", "H06b", "H06c", "H06d"]}, "prop": {"label": "Two-blade propeller", "m": 4.5, "x": 332.0711384357339, "show": true, "ids": ["H07"]}, "servo": {"label": "Two flight servos and arms", "m": 18.0, "x": 241.150265528103, "show": true, "ids": ["H09L", "H09R", "H10L", "H10R"]}, "rod": {"label": "Steel pushrods", "m": 0.896, "x": 272.50222878153977, "show": true, "ids": ["H11L", "H11R"]}, "glue": {"label": "Adhesive", "m": 8, "x": 180, "show": true, "ids": []}, "tape": {"label": "Hinge tape and straps", "m": 4, "x": 220, "show": true, "ids": []}, "leads": {"label": "Wires and connectors", "m": 8, "x": 160, "show": true, "ids": []}, "aerial": {"label": "Antennas", "m": 3, "x": 90, "show": true, "ids": []}, "bolt": {"label": "Motor and hardware screws", "m": 3, "x": 300, "show": true, "ids": []}, "tall": {"label": "Tall skid pair", "m": 18.290439800212837, "x": 143.01567358928614, "show": false, "ids": ["A30L", "A30R"]}, "astop": {"label": "Short pack stops", "m": 2.097226925931664, "x": 98.50000000000001, "show": false, "ids": ["A09a", "A09b"]}, "f_rx": {"label": "Forward RX shelf", "m": 0.7582847131409705, "x": 39.28766507564022, "show": false, "ids": ["A10"]}, "tube": {"label": "Carbon tube", "m": 0, "x": 178, "show": true, "ids": []}, "extra": {"label": "Other hardware", "m": 0, "x": 182, "show": true, "ids": []}}, "delta": 37.63841003350518, "dx": 150.90262492920797, "straps": {"1800-1": [72.0, 150.0], "1800-2": [98.0, 150.0], "1800-3": [98.0, 150.0], "1800-4": [98.0, 150.0], "1800-5": [98.0, 150.0], "1800-6": [98.0, 176.0], "1800-7": [124.0, 176.0], "1800-8": [124.0, 176.0], "1800-9": [124.0, 176.0], "1800-10": [124.0, 176.0], "1800-11": [124.0, 176.0], "850-1": [72.0, 98.0], "850-2": [72.0, 98.0], "850-3": [98.0, 124.0], "850-4": [98.0, 124.0], "850-5": [98.0, 124.0], "850-6": [98.0, 124.0], "850-7": [98.0, 124.0]}, "hull": {"P05": [[102.00000381469727, -74.00000190734863], [91.80000305175781, -72.48000144958496], [91.21449661254883, -72.3635368347168], [82.81449890136719, -69.01353645324707], [82.31813049316406, -68.68187522888184], [-5.680000305175781, -5.930000305175781], [-6.069999694824219, -5.600000381469727], [-5.979999542236328, -5.069999694824219], [-1.6779383420944214, 9.48602294921875], [-1.5502129793167114, 9.89111614227295], [-1.3951548337936401, 10.382897853851318], [1.6456972360610962, 20.02724838256836], [1.669858694076538, 20.103878498077393], [1.6779383420944214, 20.12950372695923], [2.534113049507141, 21.348464965820312], [57.0, 38.55000114440918], [346.9999885559082, 92.0], [376.99999237060547, 92.0], [379.59999084472656, 90.29999923706055], [377.79998779296875, 10.200000762939453], [376.99999237060547, 6.399997711181641], [254.58551025390625, -73.09353637695312], [252.18550872802734, -73.88353729248047], [251.60000610351562, -74.00000190734863], [102.00000381469727, -74.00000190734863]], "A30": [[102.00000381469727, -90.0], [91.80000305175781, -88.4800033569336], [91.21449661254883, -88.3635368347168], [82.81449890136719, -85.0135383605957], [82.31813049316406, -84.6818733215332], [75.51812744140625, -79.53187561035156], [-6.069999694824219, -5.600000381469727], [-5.979999542236328, -5.069999694824219], [-1.6779383420944214, 9.48602294921875], [-1.5502129793167114, 9.89111614227295], [-1.3951548337936401, 10.382897853851318], [1.6456972360610962, 20.02724838256836], [1.669858694076538, 20.103878498077393], [1.6779383420944214, 20.12950372695923], [2.534113049507141, 21.348464965820312], [57.0, 38.55000114440918], [346.9999885559082, 92.0], [376.99999237060547, 92.0], [379.59999084472656, 90.29999923706055], [377.79998779296875, 10.200000762939453], [376.99999237060547, 6.399997711181641], [255.08187866210938, -88.76187515258789], [254.58551025390625, -89.09353637695312], [252.18550872802734, -89.88353729248047], [251.60000610351562, -90.0], [102.00000381469727, -90.0]]}, "fea": {"normal-vlm-0": {"tip_mm": 1.70395033, "mass_g": 536.92, "P03_MPa": 0.544610424, "flat_index_g": 5.03537543}, "normal-vlm-3": {"tip_mm": 1.605151, "mass_g": 543.517345, "P03_MPa": 0.520221248, "flat_index_g": 5.43417241}, "normal-vlm-4": {"tip_mm": 1.63196588, "mass_g": 540.631006, "P03_MPa": 0.527139188, "flat_index_g": 5.31441486}, "normal-vlm_no_relief-0": {"tip_mm": 2.52975793, "mass_g": 536.92, "P03_MPa": 0.79670278, "flat_index_g": 3.44030344}, "normal-vlm_no_relief-3": {"tip_mm": 2.37955532, "mass_g": 543.517345, "P03_MPa": 0.762447106, "flat_index_g": 3.70885355}, "normal-vlm_no_relief-4": {"tip_mm": 2.42100738, "mass_g": 540.631006, "P03_MPa": 0.77187404, "flat_index_g": 3.62876074}, "normal-uniform_relief-0": {"tip_mm": 2.28134463, "mass_g": 536.92, "P03_MPa": 0.653433051, "flat_index_g": 4.1123586}, "normal-uniform_relief-3": {"tip_mm": 2.15595338, "mass_g": 543.517345, "P03_MPa": 0.622105361, "flat_index_g": 4.30950863}, "normal-uniform_relief-4": {"tip_mm": 2.18983254, "mass_g": 540.631006, "P03_MPa": 0.631005656, "flat_index_g": 4.33563113}, "normal-uniform_no_relief-0": {"tip_mm": 3.10715223, "mass_g": 536.92, "P03_MPa": 0.905525408, "flat_index_g": 3.01327799}, "normal-uniform_no_relief-3": {"tip_mm": 2.93035771, "mass_g": 543.517345, "P03_MPa": 0.864331218, "flat_index_g": 3.25356085}, "normal-uniform_no_relief-4": {"tip_mm": 2.97887404, "mass_g": 540.631006, "P03_MPa": 0.875740508, "flat_index_g": 3.18187025}, "normal-keys_only-0": {"tip_mm": 4.68198432, "mass_g": 536.92, "P03_MPa": 2.84307859, "flat_index_g": 5.5327852}, "normal-keys_only-3": {"tip_mm": 3.75655013, "mass_g": 543.517345, "P03_MPa": 2.14945936, "flat_index_g": 5.49649114}, "normal-keys_only-4": {"tip_mm": 3.98101753, "mass_g": 540.631006, "P03_MPa": 2.32001678, "flat_index_g": 5.4925627}, "normal-keys_uniform_no_relief-0": {"tip_mm": 8.2685385, "mass_g": 536.92, "P03_MPa": 4.73801993, "flat_index_g": 3.01328035}, "normal-keys_uniform_no_relief-3": {"tip_mm": 6.71285923, "mass_g": 543.517345, "P03_MPa": 3.5839149, "flat_index_g": 3.07035002}, "normal-keys_uniform_no_relief-4": {"tip_mm": 7.09142962, "mass_g": 540.631006, "P03_MPa": 3.86710326, "flat_index_g": 3.05834359}, "normal-moving_camera-0": {"tip_mm": 1.88128592, "mass_g": 574.558, "P03_MPa": 0.600459152, "flat_index_g": 4.56681513}, "normal-moving_camera-3": {"tip_mm": 1.76993268, "mass_g": 581.155345, "P03_MPa": 0.573019902, "flat_index_g": 4.93359593}, "normal-moving_camera-4": {"tip_mm": 1.80051314, "mass_g": 578.269006, "P03_MPa": 0.580876015, "flat_index_g": 4.82270039}, "normal-lower_mass-0": {"tip_mm": 1.72603658, "mass_g": 509.387, "P03_MPa": 0.547945273, "flat_index_g": 5.00398395}, "normal-lower_mass-3": {"tip_mm": 1.62614302, "mass_g": 515.984345, "P03_MPa": 0.523294513, "flat_index_g": 5.40063389}, "normal-lower_mass-4": {"tip_mm": 1.6532833, "mass_g": 513.098006, "P03_MPa": 0.530292714, "flat_index_g": 5.28146536}, "compliant-vlm-0": {"tip_mm": 4.0263398, "mass_g": 536.92, "P03_MPa": 1.10415959, "flat_index_g": 1.9901351}, "compliant-vlm-3": {"tip_mm": 3.45395066, "mass_g": 543.517345, "P03_MPa": 0.94172808, "flat_index_g": 2.29548102}, "compliant-vlm-4": {"tip_mm": 3.60523624, "mass_g": 540.631006, "P03_MPa": 0.98583078, "flat_index_g": 2.19878522}, "compliant-vlm_no_relief-0": {"tip_mm": 5.96983081, "mass_g": 536.92, "P03_MPa": 1.61549713, "flat_index_g": 1.33500688}, "compliant-vlm_no_relief-3": {"tip_mm": 5.11807798, "mass_g": 543.517345, "P03_MPa": 1.3796585, "flat_index_g": 1.54815422}, "compliant-vlm_no_relief-4": {"tip_mm": 5.34458604, "mass_g": 540.631006, "P03_MPa": 1.44328444, "flat_index_g": 1.480431}, "compliant-uniform_relief-0": {"tip_mm": 5.34168509, "mass_g": 536.92, "P03_MPa": 1.32633638, "flat_index_g": 1.47921094}, "compliant-uniform_relief-3": {"tip_mm": 4.62382687, "mass_g": 543.517345, "P03_MPa": 1.12718609, "flat_index_g": 1.55012597}, "compliant-uniform_relief-4": {"tip_mm": 4.81304541, "mass_g": 540.631006, "P03_MPa": 1.18129934, "flat_index_g": 1.56080018}, "compliant-uniform_no_relief-0": {"tip_mm": 7.2851761, "mass_g": 536.92, "P03_MPa": 1.83767393, "flat_index_g": 1.08387283}, "compliant-uniform_no_relief-3": {"tip_mm": 6.28795419, "mass_g": 543.517345, "P03_MPa": 1.56511651, "flat_index_g": 1.20368338}, "compliant-uniform_no_relief-4": {"tip_mm": 6.55239521, "mass_g": 540.631006, "P03_MPa": 1.638753, "flat_index_g": 1.20803318}, "compliant-keys_only-0": {"tip_mm": 7.67130288, "mass_g": 536.92, "P03_MPa": 2.84291703, "flat_index_g": 1.99013452}, "compliant-keys_only-3": {"tip_mm": 5.80534943, "mass_g": 543.517345, "P03_MPa": 1.93220474, "flat_index_g": 2.16844239}, "compliant-keys_only-4": {"tip_mm": 6.22678266, "mass_g": 540.631006, "P03_MPa": 2.13817117, "flat_index_g": 2.09830805}, "compliant-keys_uniform_no_relief-0": {"tip_mm": 13.69563, "mass_g": 536.92, "P03_MPa": 4.73783995, "flat_index_g": 1.08387254}, "compliant-keys_uniform_no_relief-3": {"tip_mm": 10.5377057, "mass_g": 543.517345, "P03_MPa": 3.21900035, "flat_index_g": 1.20101953}, "compliant-keys_uniform_no_relief-4": {"tip_mm": 11.2545506, "mass_g": 540.631006, "P03_MPa": 3.56208672, "flat_index_g": 1.15980751}, "compliant-moving_camera-0": {"tip_mm": 4.44482392, "mass_g": 574.558, "P03_MPa": 1.21740566, "flat_index_g": 1.80184266}, "compliant-moving_camera-3": {"tip_mm": 3.80837214, "mass_g": 581.155345, "P03_MPa": 1.03726797, "flat_index_g": 2.08173499}, "compliant-moving_camera-4": {"tip_mm": 3.9773191, "mass_g": 578.269006, "P03_MPa": 1.08631029, "flat_index_g": 1.99273642}, "compliant-lower_mass-0": {"tip_mm": 4.07611377, "mass_g": 509.387, "P03_MPa": 1.11096805, "flat_index_g": 1.9671439}, "compliant-lower_mass-3": {"tip_mm": 3.49855182, "mass_g": 515.984345, "P03_MPa": 0.947324245, "flat_index_g": 2.27063234}, "compliant-lower_mass-4": {"tip_mm": 3.6512542, "mass_g": 513.098006, "P03_MPa": 0.991767061, "flat_index_g": 2.17477561}}, "jobs": {"T01": {"g": 60.22, "s": 16580}, "T02": {"g": 41.25, "s": 12947}, "T03": {"g": 30.92, "s": 9183}, "T04": {"g": 43.36, "s": 23212}, "T05": {"g": 31.21, "s": 17292}, "T06": {"g": 8.01, "s": 5250}, "T07": {"g": 6.37, "s": 3741}, "T08": {"g": 16.75, "s": 4949}, "T08B": {"g": 19.79, "s": 5765}, "T00": {"g": 10.31, "s": 3913}, "PT-A": {"g": 21.86, "s": 5534}, "PT-B": {"g": 13.25, "s": 4856}, "T04_dense": {"g": 55.86, "s": 23212}, "T05_dense": {"g": 40.21, "s": 17292}, "T06_dense": {"g": 10.31, "s": 5250}, "T07_dense": {"g": 8.21, "s": 3741}, "T04_fast": {"g": 42.13, "s": 19839}, "T05_fast": {"g": 30.23, "s": 14776}, "T04_fast_dense": {"g": 54.28, "s": 19839}, "T05_fast_dense": {"g": 38.94, "s": 14776}, "A06": {"g": 5.21, "s": 1358}, "A08L": {"g": 3.98, "s": 6043}, "A08R": {"g": 3.98, "s": 6042}, "A09a": {"g": 1.08, "s": 354}, "A09b": {"g": 1.08, "s": 347}, "A10": {"g": 0.77, "s": 595}, "A30L": {"g": 9.89, "s": 2876}, "A30R": {"g": 9.89, "s": 2882}, "G10": {"g": 1.86, "s": 1174}, "G11": {"g": 1.24, "s": 446}, "G12": {"g": 0.49, "s": 168}, "G13": {"g": 0.32, "s": 363}, "G14": {"g": 5.21, "s": 2191}, "G15": {"g": 0.78, "s": 257}, "G16": {"g": 0.37, "s": 138}, "P01": {"g": 9.3, "s": 2967}, "P02": {"g": 38.67, "s": 10875}, "P03": {"g": 9.62, "s": 2830}, "P04": {"g": 4.1, "s": 1126}, "P05": {"g": 8.37, "s": 2473}, "P06": {"g": 8.38, "s": 2477}, "P07": {"g": 2.53, "s": 925}, "P08": {"g": 1.69, "s": 497}, "P09": {"g": 8.94, "s": 2823}, "P10a": {"g": 0.75, "s": 258}, "P10b": {"g": 0.75, "s": 258}, "P11": {"g": 21.02, "s": 5320}, "P12": {"g": 3.71, "s": 1752}, "P13": {"g": 0.88, "s": 281}, "P14": {"g": 8.16, "s": 1858}, "P15": {"g": 5.16, "s": 1368}, "P16L": {"g": 1.74, "s": 433}, "P16R": {"g": 1.74, "s": 433}, "P17L": {"g": 0.97, "s": 279}, "P17R": {"g": 0.97, "s": 279}, "P18L": {"g": 3.04, "s": 989}, "P18R": {"g": 3.05, "s": 987}, "P19L": {"g": 0.45, "s": 179}, "P19R": {"g": 0.45, "s": 174}, "P20": {"g": 1.01, "s": 288}, "P21": {"g": 0.58, "s": 189}, "PT01": {"g": 21.86, "s": 5550}, "PT02": {"g": 5.5, "s": 2024}, "PT03": {"g": 4.67, "s": 1675}, "PT04": {"g": 2.06, "s": 743}, "PT05": {"g": 1.03, "s": 414}, "W01L": {"g": 21.71, "s": 11532}, "W01R": {"g": 21.66, "s": 11593}, "W02L": {"g": 15.57, "s": 8481}, "W02R": {"g": 15.57, "s": 8460}, "W03L": {"g": 4.1, "s": 6489}, "W03R": {"g": 4.1, "s": 6487}, "W04L": {"g": 3.19, "s": 1864}, "W04R": {"g": 3.19, "s": 1864}}, "props": {"5x45E": {"16000": [446.9, 84.654], "18000": [566.9, 120.165], "20000": [701.5, 164.577], "22000": [850.9, 218.988]}, "5x5E": {"16000": [309.7, 55.431], "18000": [392.6, 78.442], "20000": [485.4, 107.144], "22000": [588.4, 142.224]}, "6x4E": {"16000": [573.1, 94.661], "18000": [728.6, 134.337], "20000": [904.0, 184.127]}, "6x45E": {"16000": [883.5, 174.147], "18000": [1122.7, 248.047], "20000": [1392.5, 341.039]}}};
+'use strict';
+const $=id=>document.getElementById(id);
+const put=(id,t)=>{$(id).textContent=t};
+const v=id=>Number($(id).value);
+const is=(id,t)=>$(id).value===t;
+const f=(value,n=1)=>Number(value).toFixed(n);
+const fmt=seconds=>Math.floor(Math.round(seconds/60)/60)+' h '+String(Math.round(seconds/60)%60).padStart(2,'0')+' min';
+const table=(name,rows)=>{$(name).innerHTML=rows.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')};
+const noEdit=['battery','tube','extra','pstop','astop','motor','servo','tall','f_rx'];
+const editable=Object.keys(D.groups).filter(k=>!noEdit.includes(k));
+const foamed=['inner','outer','surf','fin'];
+table('massrows',editable.map(k=>[D.groups[k].label,'<span id="model_'+k+'"></span>','<input aria-label="Measured '+D.groups[k].label+' in grams" type="number" min="0" max="1000" step="any" placeholder="auto" id="mass_'+k+'">']));
+let chosen=0;
+function derive(){
+ const long=is('pack','1800'),pt=is('camera','pt'),tall=is('gear','tall'),front=is('rx','front');
+ const tube=v('tube'),batt=v('packmass'),rho=v('rho');
+ const count=long?11:7,start=long?111:88.5;
+ let m=0,M=0;
+ function add(mass,x){m+=mass;M+=mass*x}
+ for(const k of editable){
+  const item=D.groups[k==='gear'&&tall?'tall':k];
+  const base=item.m*(foamed.includes(k)?rho/.62:1);
+  put('model_'+k,f(base,2));
+  $('model_'+k).parentElement.previousElementSibling.textContent=item.label;
+  const inp=$('mass_'+k);
+  if(k==='gear')inp.setAttribute('aria-label','Measured '+item.label+' in grams');
+  add(inp.value===''?base:Number(inp.value),k==='rx'&&front?38:item.x);
+ }
+ if(front)add(D.groups.f_rx.m,D.groups.f_rx.x);
+ add(2*v('servo'),D.groups.servo.x);
+ add(v('motor'),D.groups.motor.x);
+ if(tube)add(Math.PI/4*(25-tube*tube)*350*.0015,178);
+ if(pt)add(D.delta,D.dx);
+ add(v('fc'),v('fx'));add(v('bec'),v('bx'));
+ const mover=batt+D.groups[long?'pstop':'astop'].m;
+ m+=mover;M+=batt*v('shift');
+ const ideal=(182*m-M)/mover;
+ const pos=Array.from({length:count},(_,i)=>start+5*i);
+ const best=pos.reduce((prev,x,i)=>Math.abs(x-ideal)<Math.abs(pos[prev]-ideal)?i:prev,0);
+ const targets=pos.map(x=>(M+mover*x)/m);
+ return {long,pt,tall,front,m,M,mover,ideal,pos,best,targets,reachable:ideal>=start&&ideal<=pos[count-1]};
+}
+function showBalance(r,reset){
+ if(reset||chosen>=r.pos.length)chosen=r.best;
+ const x=r.pos[chosen],cg=r.targets[chosen],idx=chosen+1,strap=D.straps[$('pack').value+'-'+idx];
+ const span=r.long?105:60,len=span/2,margin=(192.19877-cg)/168.97217*100,step=5*r.mover/r.m;
+ put('best',r.reachable?'Nearest position · '+(r.best+1)+' of '+r.pos.length:'Target outside tray travel');
+ put('auw',f(r.m)+' g');put('cg',f(cg-92,2)+' mm');put('wl',f(r.m/12.936)+' g/dm²');
+ put('detent',idx+' / '+r.pos.length+' · X'+f(x));
+ const out=$('stations');
+ if(out.childElementCount!==r.pos.length){
+  out.replaceChildren(...r.pos.map((_,i)=>{
+   const b=document.createElement('button');b.type='button';b.textContent=i+1;b.setAttribute('aria-label','Use battery detent '+(i+1));
+   b.addEventListener('click',()=>{chosen=i;$('measured').value='';refresh(false)});return b
+  }));
+ }
+ Array.from(out.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===chosen)));
+ $('packbar').setAttribute('x',15+x-len);$('packbar').setAttribute('width',span);
+ $('packlabel').setAttribute('x',15+x);put('packlabel',r.long?'1800 mAh':'850');
+ $('cgpin').setAttribute('transform','translate('+Math.max(40,Math.min(345,cg+15))+' 0)');
+ put('pintext','CG X'+f(cg,2));
+ const direction=(chosen<r.best?'aft':'forward');
+ const text=r.reachable?(chosen===r.best?'Closest detent to X182. Confirm by physical balance.':'Move the pack '+direction+' by '+Math.abs(chosen-r.best)+' position(s) to approach X182.'):'Ideal pack centre X'+f(r.ideal)+' is outside X'+r.pos[0]+'–'+r.pos.at(-1)+'. Change the layout and recheck. Do not force the stops.';
+ put('travel',text+((r.best===0||r.best===r.pos.length-1)&&r.reachable?' The nearest position is an end stop.':''));
+ $('travel').classList.toggle('warn',!r.reachable);
+ const sp=cl=>3.6*Math.sqrt(2*r.m*.00980665/(1.225*.12936*cl));
+ const stop=r.long?54.72:32.22;
+ table('results',[['Battery position','X'+f(x)+' mm'],['Ideal pack centre','X'+f(r.ideal,2)+' mm'],['Front / rear stop pins',f(x-stop,2)+' / '+f(x+stop,2)+' mm'],['Strap positions',strap.join(' / ')+' mm'],['Strap width',(r.long?10:8)+' mm'],['CG movement per detent',f(step,2)+' mm'],['Estimated static margin',f(margin,2)+'%'],['Stall estimate only',f(sp(1))+'–'+f(sp(.7))+' km/h']]);
+ if($('measured').value===''){put('move','Enter a measured value to estimate the correction.');return}
+ const correction=(90-v('measured'))*r.m/r.mover,desired=x+correction,move=Math.round(correction/5);
+ const reach=desired>=r.pos[0]&&desired<=r.pos.at(-1);
+ put('move',!reach?'Correction needs X'+f(desired)+', outside the tray. Change the layout and check again.':move===0?'The closest detent is already selected. Recheck the physical balance.':'Move '+Math.abs(move)+' position(s) '+(move>0?'aft':'forward')+' to detent '+(idx+move)+'. Secure the pack and measure again.');
+}
+function ground(){
+ const tall=is('gear','tall'),p=v('pitch'),a=p*Math.PI/180,si=Math.sin(a),co=Math.cos(a),rad=v('diam')*12.7;
+ const low=([x,z])=>z*co-x*si;
+ const point=D.hull[tall?'A30':'P05'].reduce((r,q)=>low(q)<low(r)?q:r);
+ const c=low(point)+v('sink'),gap=low([si>=0?348:315.9,5.5-rad])-c;
+ const floor=x=>-(c+si*x)/co;
+ put('pitchval',f(p)+'°');put('sinkval',f(v('sink'))+' mm');
+ $('soil').setAttribute('d','M-22 '+floor(-22)+' L394 '+floor(394)+' V220 H-22 Z');
+ $('touch').setAttribute('cx',point[0]);$('touch').setAttribute('cy',-point[1]);
+ $('disk').setAttribute('y',-5.5-rad);$('disk').setAttribute('height',2*rad);
+ $('side').setAttribute('href','docs/images/side-'+(tall?'tall':'low')+'.png');
+ put('gap',f(gap)+' mm clearance');
+ const mismatch=!tall&&v('diam')===6;
+ put('groundnote',(mismatch?'Use the tall pair with a 6 inch propeller. ':'')+(gap<=0?'The modeled disk reaches the ground.':gap<5?'Very little margin remains for flex or uneven ground.':'Positive static gap. Check actual clearances before use.'));
+ $('groundnote').classList.toggle('warn',gap<5||mismatch);return gap;
+}
+function structure(){
+ const factor=v('g'),cases=[0,3,4].map(i=>D.fea[$('pattern').value+'-'+i]);
+ const names=['Printed keys','5 × 3 mm','5 × 4 mm'];
+ const base=cases[0],scale=Math.max(...cases.map(i=>i.tip_mm))*factor;
+ put('gval',f(factor)+' g');put('lift',f(base.mass_g*.00980665*factor,2)+' N');put('perwing',f(base.mass_g*factor/2)+' gf');put('tip',f(base.tip_mm*factor,2)+' mm');
+ $('barspace').innerHTML=cases.map((r,i)=>'<div class="spread" style="margin-top:16px">'+names[i]+'<b>'+f(r.tip_mm*factor,2)+' mm</b></div><div class="bar"><i class="'+(r.flat_index_g<=factor?'mark':'')+'" style="width:'+f(100*r.tip_mm*factor/scale,3)+'%"></i></div>').join('');
+ const flagged=names.filter((n,i)=>factor>=cases[i].flat_index_g);
+ put('flags',flagged.length?'Flat-skin warning reached for '+flagged.join(', ')+'. Displacement beyond the warning is a linear extrapolation.':'Below the selected flat-skin warning. Joint strength and flight safety remain unverified.');
+ $('flags').classList.toggle('warn',!!flagged.length);
+ table('loads',cases.map((r,i)=>[names[i],f(r.mass_g,2),f(r.P03_MPa*factor,3),f(r.flat_index_g,2)]));
+}
+
+function cost(){
+ const jobs=['T01','T02','T03','T04','T05','T06','T07',is('gear','tall')?'T08B':'T08'];
+ if(v('coupons'))jobs.unshift('T00','G13','G10');
+ if(is('camera','pt'))jobs.push('PT-B','PT-A');
+ let sec=0,pla=0,lw=0;
+ table('jobs',jobs.map(k=>{
+  const light=['T04','T05','T06','T07','G10','G13'].includes(k);
+  const tag=k+(['T04','T05'].includes(k)?$('fast').value:'')+(light&&k.startsWith('T')?$('flow').value:'');
+  const j=D.jobs[tag];sec+=j.s;if(light)lw+=j.g;else pla+=j.g;
+  return [k,light?'LW-PLA':'PLA',f(j.g,2),fmt(j.s)];
+ }));
+ const fil=(pla*v('pla')+lw*v('lw'))/1000,energy=sec*v('watts')/3600000;
+ put('duration',fmt(sec)+' · '+f(pla+lw,2)+' g');put('std',f(pla,2)+' g');put('foam',f(lw,2)+' g');put('money',f(fil+energy*v('energy'),2));
+ put('costnote','Filament '+f(fil,2)+' plus '+f(energy,2)+' kWh at the entered rate. Estimated energy cost '+f(energy*v('energy'),2)+'.');return{sec,pla,lw}
+}
+function power(r){
+ const prop=$('prop').value;
+ $('rpm').options[3].disabled=prop.startsWith('6');
+ if(prop.startsWith('6')&&v('rpm')>20000)$('rpm').value='20000';
+ const row=D.props[prop]?.[$('rpm').value];
+ put('thrust',row?f(row[0])+' gf':'—');put('wat',row?f(row[1])+' W':'—');
+ put('amps',row?f(row[1]*100/v('volts')/v('eff'))+' A':'—');
+ put('ratio',row?'Static thrust / weight '+f(row[0]/r.m,2)+' at '+f(r.m)+' g. A computed RPM row does not establish that your motor can reach it safely.'+(prop.startsWith('6')&&is('gear','low')?' Select tall skids for 6 inch clearance.':''):'No matching curve. Obtain measured data for the actual motor and blades.');
+}
+function refresh(reset){
+ const bad=document.querySelector('input:invalid');
+ $('errors').hidden=!bad;
+ document.querySelectorAll('section .layout > .box:last-child, #balance .layout > .stack:last-child').forEach(e=>e.classList.toggle('off',!!bad&&!e.contains(bad)));
+ if(bad){if(bad===$('measured'))put('move','Check the measurement range.');put('errors','Enter a valid value for '+(bad.getAttribute('aria-label')||bad.parentElement.textContent.trim()||'this field')+'. Values outside the stated input range cannot be calculated.');return}
+ const r=derive();showBalance(r,reset);ground();structure();cost();power(r);
+ return r;
+}
+function gear(k){
+ for(const id of ['gear','ggear','cgear'])$(id).value=k;
+ $('mass_gear').value='';
+}
+function pack(){
+ const long=is('pack','1800');$('packmass').value=long?'155':'80';$('rx').value=long?'rear':'front';
+}
+function clearweights(){
+ for(const k of editable)$('mass_'+k).value='';
+ $('measured').value='';refresh(true)
+}
+function reset(){
+ for(const e of document.querySelectorAll('select'))e.selectedIndex=Array.from(e.options).findIndex(i=>i.defaultSelected)>=0?Array.from(e.options).findIndex(i=>i.defaultSelected):0;
+ for(const e of document.querySelectorAll('input'))e.value=e.defaultValue;
+ gear('low');pack();clearweights();
+}
+$('reset').onclick=reset;$('clearweights').onclick=clearweights;
+$('choose').onclick=()=>{$('measured').value='';refresh(true)};
+const independent=['g','pattern','diam','pitch','sink','flow','fast','coupons','pla','lw','watts','energy','volts','eff','rpm','prop','measured'];
+for(const inp of document.querySelectorAll('select,input')){
+ inp.addEventListener(inp.tagName==='SELECT'?'change':'input',()=>{
+  if(['gear','cgear','ggear'].includes(inp.id))gear(inp.value);
+  if(inp.id==='pack')pack();
+  const reset=!independent.includes(inp.id);
+  if(reset)$('measured').value='';
+  refresh(reset)
+ });
+}
+for(const b of document.querySelectorAll('[data-panel]')){
+ b.onclick=()=>{
+  const bad=document.querySelector('input:invalid');
+  if(bad&&bad.closest('section').id!==b.dataset.panel){
+   const d=bad.closest('details');if(d)d.open=true;
+   bad.focus();bad.reportValidity();return;
+  }
+  for(const s of document.querySelectorAll('section'))s.hidden=s.id!==b.dataset.panel;
+  for(const t of document.querySelectorAll('[data-panel]'))t.setAttribute('aria-pressed',String(t===b));
+ }
+}
+reset();
+
+</script></body></html>
