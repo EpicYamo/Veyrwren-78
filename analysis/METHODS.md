@@ -31,6 +31,14 @@ Dimensions are outside diameter, inside diameter and length. The 3 mm bore gives
 
 These rows extrapolate linear bending. They are not load targets for a bench test. Some plausible combinations of assumptions produce a local instability warning before 2 g. No load in this table proves flight suitability. A concentrated tip load would produce a different bending moment.
 
+### What 1.08 g means for a first build
+
+Here g is a load factor. In straight, steady, wings-level flight the lift equals the weight and the load factor is 1. A value of 1.08 means 8% more lift. In a coordinated turn holding altitude the factor is approximately 1 / cos(bank angle). At 30° it is 1.15, at 45° it is 1.41 and at 60° it is 2.00. See the [FAA Airplane Flying Handbook](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/11_afh_ch10.pdf#page=2). These examples illustrate demand. They do not set permissible bank angles.
+
+A tip moving upward under load is normal elastic bending. A local warning means the thin upper skin between two webs could start to wrinkle in that particular calculation. The model does not simulate a wing folding, crack growth or the load at which a joint separates. It also does not exclude those failures.
+
+The 3 mm bore tube helps most with centre stiffness. The tip changes by 0.099 mm at 1 g under nominal conditions. Under the adverse assumptions the warning changes from 1.08 to 1.20 and shifts beyond the tube. Making the tube mandatory would leave the shortfall unresolved. Prioritize the printed wall, the two bonded joints and guarded tests. Do not fly on the strength of these numbers alone.
+
 ### What changes the local warning
 
 For each closed bay in compression, the model compares the top skin strain with a simply supported flat strip. The table gives the first load factor where the two become equal. A local wrinkle, bond failure, heat softening or print defect can occur earlier. Curvature can also delay wrinkling. No safety factor is included.
