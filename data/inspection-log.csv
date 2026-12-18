@@ -1,0 +1,12 @@
+date,build_id,part_or_plate,filament_lot,slicer_profile,layer_mm,nozzle_C,bed_C,flow_percent,wall_1_mm,wall_2_mm,wall_3_mm,wall_4_mm,trimmed_mass_g,bond_and_cure,defects,decision,notes
+,,T00,,,,,,,,,,,,,,,
+,,G13,,,,,,,,,,,,,,,
+,,G10,,,,,,,,,,,,,,,
+,,T01,,,,,,,,,,,,,,,
+,,T02,,,,,,,,,,,,,,,
+,,T03,,,,,,,,,,,,,,,
+,,T04,,,,,,,,,,,,,,,
+,,T05,,,,,,,,,,,,,,,
+,,T06,,,,,,,,,,,,,,,
+,,T07,,,,,,,,,,,,,,,
+,,T08 or T08B,,,,,,,,,,,,,,,

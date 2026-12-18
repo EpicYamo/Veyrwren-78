@@ -1,0 +1,31 @@
+group,description,part_ids,mass_g,centroid_x_mm,in_reference,position_rule
+shell,"Nose, fuselage, hatch and locks",P01 P02 P11 P12 P13 P14 P15 P20 P21,89.1647,162.768,True,Fixed reference
+gear,Low skid pair,P05 P06,15.52793,145.346,True,Fixed reference
+beam,Spar and joiners,P03 P04 P16L P16R P17L P17R,17.99125,198.912,True,Fixed reference
+tray,"Battery tray, VTX and ESC mounts",P07 P08 P09,12.94146,120.318,True,Fixed reference
+pstop,Long pack stops,P10a P10b,1.34101,141.0,True,Use battery center
+servo_mount,Servo cassettes and horns,P18L P18R P19L P19R,6.68063,248.405,True,Fixed reference
+inner,Inboard panels,W01L W01R,45.65372,207.188,True,Multiply mass by effective LW density / 0.62
+outer,Outboard panels,W02L W02R,33.73756,249.309,True,Multiply mass by effective LW density / 0.62
+surf,Ribbed elevons,W03L W03R,8.35354,325.586,True,Multiply mass by effective LW density / 0.62
+fin,Vertical fins,W04L W04R,7.0883,328.429,True,Multiply mass by effective LW density / 0.62
+camera,Ratel 2 and screws,H01a H01b H01c H01d,8.5,9.633,True,Fixed reference
+vtx,Video transmitter and heat sink,H02a H02b H02c,8.0,73.0,True,Fixed reference
+esc,ESC and BEC,H03,15.0,124.0,True,Fixed reference
+rx,Receiver,H04,5.0,249.0,True,X38 with forward shelf
+battery,Battery pack,H05a H05b H05c,155.0,141.0,True,Use battery center
+motor,"Motor, shaft and nut",H06a H06b H06c H06d,30.0,319.854,True,Fixed reference
+prop,Two-blade propeller,H07,4.5,332.071,True,Fixed reference
+servo,Two flight servos and arms,H09L H09R H10L H10R,18.0,241.15,True,Fixed reference
+rod,Steel pushrods,H11L H11R,0.896,272.502,True,Fixed reference
+glue,Adhesive,,8,180,True,Fixed reference
+tape,Hinge tape and straps,,4,220,True,Fixed reference
+leads,Wires and connectors,,8,160,True,Fixed reference
+aerial,Antennas,,3,90,True,Fixed reference
+bolt,Motor and hardware screws,,3,300,True,Fixed reference
+tall,Tall skid pair,A30L A30R,18.29044,143.016,False,Fixed reference
+astop,Short pack stops,A09a A09b,2.09723,98.5,False,Use battery center
+f_rx,Forward RX shelf,A10,0.75828,39.288,False,Fixed reference
+tube,Carbon tube,,0,178,False,Fixed reference
+extra,Other hardware,,0,182,False,Fixed reference
+pt,Net pan-tilt conversion at neutral,PT01 PT02 PT03 PT04 PT05 with hardware less displaced equipment,37.63841,150.903,False,Includes two 9 g servos and 4 g wiring

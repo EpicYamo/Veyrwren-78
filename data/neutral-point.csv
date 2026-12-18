@@ -1,0 +1,5 @@
+span_panels,chord_panels,centre_model,neutral_point_x_mm,slope_CL_per_rad
+40,5,flat,192.5221,3.93001
+64,8,flat,192.3136,3.90904
+80,12,flat,192.1988,3.90146
+64,8,linear,191.8987,3.901

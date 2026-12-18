@@ -1,0 +1,13 @@
+plate,file,part_ids,material,layer_mm,brim_mm,max_z_mm,trial_g,higher_flow_g,seconds
+T01,print/plates/T01-fuselage.3mf,P02 P11,PLA,0.24,15,228.18,60.21,60.21,16564
+T02,print/plates/T02-mounts.3mf,P01 P14 P12 P15 P18L P18R P07 P08 P19L P19R P10a P10b,PLA,0.2,7,52.07,41.25,41.25,12947
+T03,print/plates/T03-joiners.3mf,P03 P04 P20 P21 P09 P16L P16R P17L P17R P13,PLA,0.2,3,10.6,30.92,30.92,9183
+T04,print/plates/T04-inboard.3mf,W01R W01L,Hyper LW-PLA,0.24,5,148.67,43.36,55.86,23212
+T05,print/plates/T05-outboard.3mf,W02R W02L,Hyper LW-PLA,0.24,6,209.99,31.21,40.21,17292
+T06,print/plates/T06-elevons.3mf,W03R W03L,Hyper LW-PLA,0.24,14,206.1,8.01,10.31,5250
+T07,print/plates/T07-fins.3mf,W04R W04L,Hyper LW-PLA,0.2,0,5.2,6.37,8.21,3741
+T08,print/plates/T08-low-skids.3mf,P05 P06,PLA,0.2,3,5.007,16.75,16.75,4949
+T08B,print/plates/T08B-tall-skids.3mf,A30L A30R,PLA,0.2,3,5.007,19.79,19.79,5765
+T00,print/plates/T00-fit-test.3mf,G11 G12 G14 G15 G16 P20 P21,PLA,0.2,6,35.0,10.31,10.31,3913
+PT-A,print/plates/PT-A-hatch.3mf,PT01,PLA,0.24,15,181.552,21.85,21.85,5535
+PT-B,print/plates/PT-B-mechanism.3mf,PT02 PT03 PT04 PT05,PLA,0.2,4,24.53,13.25,13.25,4856

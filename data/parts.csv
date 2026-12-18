@@ -1,0 +1,55 @@
+id,part,filament,plate,file,print_X_mm,print_Y_mm,print_Z_mm,CAD_g_at_reference_density,isolated_slice_g,isolated_layer_mm,isolated_brim_mm,isolated_seconds,triangles,first_cut_mm2,isolated_regions_flagged,empty_sections,largest_overhang_check_Z_mm,fit_note
+A06,Rectangular-pattern firewall,PLA,Single,print/stl/options/A06-rectangular-pattern-firewall.stl,37.0,38.0,6.22,5.149,5.21,0.2,0,1358,1692,1164.17,0,0,,Use instead of P15 for 16 x 16 to 16 x 19 mm adjacent holes.
+A08L,Spiral elevon envelope left,Hyper LW-PLA,Single,print/stl/options/A08L-spiral-elevon-envelope-left.stl,77.909,22.796,206.1,,3.98,0.2,15,6043,100,104.63,0,0,,One at a time in spiral mode only. This is a solid envelope.
+A08R,Spiral elevon envelope right,Hyper LW-PLA,Single,print/stl/options/A08R-spiral-elevon-envelope-right.stl,77.909,22.796,206.1,,3.98,0.2,15,6042,100,104.63,0,0,,One at a time in spiral mode only. This is a solid envelope.
+A09a,Short battery front stop,PLA,Single,print/stl/options/A09a-short-battery-front-stop.stl,12.0,33.36,6.54,1.049,1.08,0.2,0,354,66,156.8,0,0,,Short battery front stop. See the build guide.
+A09b,Short battery rear stop,PLA,Single,print/stl/options/A09b-short-battery-rear-stop.stl,12.0,33.36,6.54,1.049,1.08,0.2,0,347,66,156.8,0,0,,Short battery rear stop. See the build guide.
+A10,Forward receiver shelf,PLA,Single,print/stl/options/A10-forward-receiver-shelf.stl,9.78,20.44,22.95,0.758,0.77,0.2,2,595,116,37.0,0,0,,Forward receiver shelf. See the build guide.
+A30L,Tall skid left,PLA,T08B,print/stl/options/A30L-tall-skid-left.stl,206.63,82.904,5.007,9.145,9.89,0.2,3,2876,970,2780.56,0,0,1.5,Tall skid left. See the build guide.
+A30R,Tall skid right,PLA,T08B,print/stl/options/A30R-tall-skid-right.stl,206.63,82.904,5.007,9.145,9.89,0.2,3,2882,970,2780.56,0,0,1.5,Tall skid right. See the build guide.
+G10,Root section gauge,Hyper LW-PLA,Single,print/stl/tests/G10-root-section-gauge.stl,148.265,133.605,12.0,1.958,1.86,0.2,0,1174,1156,263.22,0,0,,12 mm extrusion of the Y38 section. Test with G11 and G12.
+G11,Box spar sample,PLA,T00,print/stl/tests/G11-box-spar-sample.stl,7.8,24.0,10.6,1.217,1.24,0.2,0,446,64,187.2,0,0,9.5,Box spar sample. See the build guide.
+G12,Rear key sample,PLA,T00,print/stl/tests/G12-rear-key-sample.stl,4.7,18.0,4.2,0.441,0.49,0.2,3,168,12,84.6,0,0,,Rear key sample. See the build guide.
+G13,Single-wall gauge,Hyper LW-PLA,Single,print/stl/tests/G13-single-wall-gauge.stl,32.0,22.0,12.0,0.348,0.32,0.2,0,363,160,46.8,0,0,,Check four wall centers away from the seam. Aim for 0.40 to 0.50 mm.
+G14,Skid receiver sample,PLA,T00,print/stl/tests/G14-skid-receiver-sample.stl,11.85,44.54,35.0,5.06,5.21,0.2,6,2191,326,249.09,0,0,28.7,Skid receiver sample. See the build guide.
+G15,Right T head sample,PLA,T00,print/stl/tests/G15-right-t-head-sample.stl,24.0,10.5,5.007,0.691,0.78,0.2,3,257,80,101.33,0,0,1.5,Right T head sample. See the build guide.
+G16,Brace socket sample,PLA,T00,print/stl/tests/G16-brace-socket-sample.stl,11.3,10.627,3.292,0.325,0.37,0.2,3,138,128,80.07,0,0,,Brace socket sample. See the build guide.
+P01,Camera fork and nose guard,PLA,T02,print/stl/pla/P01-camera-fork-and-nose-guard.stl,46.0,60.0,52.07,9.227,9.3,0.2,5,2967,2568,230.75,0,0,11.1,19.44 mm clear gap. Seat the camera from the front at +17.5 degrees.
+P02,Fuselage and four T slots,PLA,T01,print/stl/pla/P02-fuselage-and-four-t-slots.stl,34.8,60.0,228.18,39.395,38.67,0.24,7,10875,1980,153.51,0,0,96.08,Slide both skids 22 mm aft and lock with P21. Keep the rails free of adhesive.
+P03,Through box spar,PLA,T03,print/stl/pla/P03-through-box-spar.stl,7.8,204.0,10.6,9.008,9.62,0.2,5,2830,96,1591.2,0,0,9.5,Mandatory 204 mm box spar. Fit one optional 5 x 350 mm tube before closing the wing.
+P04,Rear anti-rotation key,PLA,T03,print/stl/pla/P04-rear-anti-rotation-key.stl,4.2,156.0,4.7,3.819,4.1,0.2,3,1126,12,655.2,0,0,,Center at X232. Bond into the two inboard sockets.
+P05,Low skid left,PLA,T08,print/stl/pla/P05-low-skid-left.stl,206.63,65.647,5.007,7.764,8.37,0.2,3,2473,1020,2309.43,0,0,1.5,Low skid left. See the build guide.
+P06,Low skid right,PLA,T08,print/stl/pla/P06-low-skid-right.stl,206.63,65.647,5.007,7.764,8.38,0.2,3,2477,1020,2309.43,0,0,1.5,Low skid right. See the build guide.
+P07,Dual-pattern analog VTX tray,PLA,T02,print/stl/pla/P07-dual-pattern-analog-vtx-tray.stl,40.8,40.8,5.16,2.415,2.53,0.2,0,925,5904,1038.65,0,0,,Choose 20 or 30.5 mm hole spacing. Check actual stack height and cooling.
+P08,Ventilated ESC bridge,PLA,T02,print/stl/pla/P08-ventilated-esc-bridge.stl,44.0,24.0,7.08,1.659,1.69,0.2,0,497,296,461.3,0,0,2.3,Ventilated ESC bridge. See the build guide.
+P09,Battery rail,PLA,T03,print/stl/pla/P09-battery-rail.stl,167.8,44.0,5.18,8.868,8.94,0.2,0,2823,2676,5763.47,0,0,,"Count from the nose. 11 detents for the long pack, seven for the short one."
+P10a,Long battery front stop,PLA,T02,print/stl/pla/P10a-long-battery-front-stop.stl,4.0,32.0,5.33,0.671,0.75,0.2,3,258,44,128.0,0,0,,Long battery front stop. See the build guide.
+P10b,Long battery rear stop,PLA,T02,print/stl/pla/P10b-long-battery-rear-stop.stl,4.0,32.0,5.33,0.671,0.75,0.2,3,258,44,128.0,0,0,,Long battery rear stop. See the build guide.
+P11,Sliding service hatch,PLA,T01,print/stl/pla/P11-sliding-service-hatch.stl,60.663,60.0,181.552,21.414,21.01,0.24,15,5311,918,75.77,0,0,5.84,"Slide the front tongue forward into P01, then lower the rear. Keep the latch clear."
+P12,Receiver hatch and antenna exit,PLA,T02,print/stl/pla/P12-receiver-hatch-and-antenna-exit.stl,18.444,60.0,50.98,3.568,3.71,0.2,7,1752,1144,61.16,0,0,29.7,Receiver hatch and antenna exit. See the build guide.
+P13,Flexible hatch pin,PLA,T03,print/stl/pla/P13-flexible-hatch-pin.stl,8.4,66.63,3.0,0.739,0.88,0.2,3,281,126,196.06,0,0,,Install from the right. Keep both flexible prongs free.
+P14,Vented tail cone,PLA,T02,print/stl/pla/P14-vented-tail-cone.stl,38.0,60.0,41.0,8.239,8.16,0.2,5,1858,1444,256.03,0,0,9.9,Vented tail cone. See the build guide.
+P15,Cross-pattern firewall,PLA,T02,print/stl/pla/P15-cross-pattern-firewall.stl,37.0,38.0,6.22,5.098,5.16,0.2,0,1368,1760,1151.42,0,0,,M3 cross pattern. Compare the actual motor base with the full-size gauge.
+P16L,Front splice key left,PLA,T03,print/stl/pla/P16L-front-splice-key-left.stl,7.0,49.0,4.0,1.701,1.74,0.2,0,433,12,343.0,0,0,,"Front panel joiner at X200, centered on Y179."
+P16R,Front splice key right,PLA,T03,print/stl/pla/P16R-front-splice-key-right.stl,7.0,49.0,4.0,1.701,1.74,0.2,0,433,12,343.0,0,0,,"Front panel joiner at X200, centered on Y179."
+P17L,Rear splice key left,PLA,T03,print/stl/pla/P17L-rear-splice-key-left.stl,4.7,36.0,4.2,0.881,0.97,0.2,3,279,12,169.2,0,0,,"Rear panel joiner at X232, centered on Y179."
+P17R,Rear splice key right,PLA,T03,print/stl/pla/P17R-rear-splice-key-right.stl,4.7,36.0,4.2,0.881,0.97,0.2,3,279,12,169.2,0,0,,"Rear panel joiner at X232, centered on Y179."
+P18L,Servo cassette left,PLA,T02,print/stl/pla/P18L-servo-cassette-left.stl,37.36,60.595,13.01,2.912,3.04,0.2,0,989,1012,1616.64,0,0,8.1,Lower servo into the cassette from below. Keep the output slot clear.
+P18R,Servo cassette right,PLA,T02,print/stl/pla/P18R-servo-cassette-right.stl,37.36,60.595,13.01,2.912,3.05,0.2,0,987,1014,1616.64,0,0,8.1,Lower servo into the cassette from below. Keep the output slot clear.
+P19L,Control horn left,PLA,T02,print/stl/pla/P19L-control-horn-left.stl,23.744,19.379,5.65,0.428,0.45,0.2,0,179,906,163.68,0,0,,Align the horn hole over the hinge. Nominal wire diameter 1 mm.
+P19R,Control horn right,PLA,T02,print/stl/pla/P19R-control-horn-right.stl,23.744,19.379,5.65,0.428,0.45,0.2,0,174,906,163.68,0,0,,Align the horn hole over the hinge. Nominal wire diameter 1 mm.
+P20,Skid cross brace,PLA,T03 / T00,print/stl/pla/P20-skid-cross-brace.stl,70.696,8.4,2.4,1.005,1.01,0.2,0,288,374,337.55,0,0,,Snap between both skids at X172. Check both barbs.
+P21,Skid retaining pin,PLA,T03 / T00,print/stl/pla/P21-skid-retaining-pin.stl,50.18,7.8,2.8,0.479,0.58,0.2,3,189,124,138.03,0,0,,"Fork first, from right to left. The barb faces the nose."
+PT01,Reinforced service hatch,PLA,PT-A,print/stl/pan-tilt/PT01-reinforced-service-hatch.stl,60.663,60.0,181.552,22.247,21.85,0.24,15,5521,1730,75.77,0,0,77.84,Replaces P11. Retain P12 and P13. Check wire slack.
+PT02,Pan servo mount,PLA,PT-B,print/stl/pan-tilt/PT02-pan-servo-mount.stl,46.4,32.4,18.28,5.163,5.5,0.2,4,2024,2068,1066.08,0,0,11.9,Pan servo mount. See the build guide.
+PT03,Pan platform and tilt mount,PLA,PT-B,print/stl/pan-tilt/PT03-pan-platform-and-tilt-mount.stl,40.22,34.1,24.53,4.421,4.67,0.2,4,1675,984,883.04,0,0,21.3,Pan platform and tilt mount. See the build guide.
+PT04,Camera cradle,PLA,PT-B,print/stl/pan-tilt/PT04-camera-cradle.stl,27.39,24.24,15.95,1.91,2.06,0.2,4,743,878,267.0,0,0,12.7,Camera cradle. See the build guide.
+PT05,Vented nose blank,PLA,PT-B,print/stl/pan-tilt/PT05-vented-nose-blank.stl,19.0,19.0,7.05,0.921,1.03,0.2,4,414,700,322.16,0,0,4.5,Replaces the fixed camera in the nose. Keep both vents open.
+W01L,Inboard panel left,Hyper LW-PLA,T04,print/stl/lw-pla/W01L-inboard-panel-left.stl,171.405,155.976,148.67,22.827,21.71,0.24,5,11532,3112,1633.59,0,0,,"Two extra webs near the root. The underside balance ridge is at X182, 53 mm off center."
+W01R,Inboard panel right,Hyper LW-PLA,T04,print/stl/lw-pla/W01R-inboard-panel-right.stl,171.405,155.976,148.67,22.827,21.66,0.24,5,11593,3120,1633.59,0,0,,"Two extra webs near the root. The underside balance ridge is at X182, 53 mm off center."
+W02L,Outboard panel left,Hyper LW-PLA,T05,print/stl/lw-pla/W02L-outboard-panel-left.stl,139.84,122.714,209.99,16.869,15.57,0.24,5,8481,1988,1543.89,0,0,31.04,One additional web ahead of the front key. Route the servo lead before bonding.
+W02R,Outboard panel right,Hyper LW-PLA,T05,print/stl/lw-pla/W02R-outboard-panel-right.stl,139.84,122.714,209.99,16.869,15.57,0.24,5,8460,1990,1543.89,0,0,31.04,One additional web ahead of the front key. Route the servo lead before bonding.
+W03L,Ribbed elevon left,Hyper LW-PLA,T06,print/stl/lw-pla/W03L-ribbed-elevon-left.stl,77.909,22.796,206.1,4.177,4.1,0.2,15,6489,264,104.63,0,0,205.52,Hinge on top with the bevel below. Use normal layers.
+W03R,Ribbed elevon right,Hyper LW-PLA,T06,print/stl/lw-pla/W03R-ribbed-elevon-right.stl,77.909,22.796,206.1,4.177,4.1,0.2,15,6487,264,104.63,0,0,205.52,Hinge on top with the bevel below. Use normal layers.
+W04L,Vertical tip fin left,Hyper LW-PLA,T07,print/stl/lw-pla/W04L-vertical-tip-fin-left.stl,139.97,96.478,5.2,3.544,3.19,0.2,0,1864,472,6862.23,0,0,,Print the outer face flat with ribs and tabs up.
+W04R,Vertical tip fin right,Hyper LW-PLA,T07,print/stl/lw-pla/W04R-vertical-tip-fin-right.stl,139.97,96.478,5.2,3.544,3.19,0.2,0,1864,472,6862.23,0,0,,Print the outer face flat with ribs and tabs up.

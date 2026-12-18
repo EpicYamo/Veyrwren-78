@@ -1,0 +1,31 @@
+operation,assumption,moving,compared_with,offset_X_mm,offset_Y_mm,offset_Z_mm,samples,min_sample_gap_mm,interferences
+Tall set slide,rigid,A30L A30R P20,P01 P02 P09 P03 H03 W01L W01R H05a P14 G01,-22.0,0.0,0.0,89,0.22,0
+Tall set entry,rigid,A30L A30R P20,P01 P02 P09 P03 H03 W01L W01R H05a P14 G01,0.0,0.0,-13.0,53,0.22,0
+Tall set lock,compressed tab,P21,A30L A30R P02 P01,0.0,50.0,0.0,201,0.22,0
+Tall set brace,compressed tab,P20,A30R,0.0,-11.0,0.0,56,0.22,0
+Low set slide,rigid,P05 P06 P20,P01 P02 P09 P03 H03 W01L W01R H05a P14 G01,-22.0,0.0,0.0,89,0.22,0
+Low set entry,rigid,P05 P06 P20,P01 P02 P09 P03 H03 W01L W01R H05a P14 G01,0.0,0.0,-13.0,53,0.22,0
+Low set lock,compressed tab,P21,P05 P06 P02 P01,0.0,50.0,0.0,201,0.22,0
+Low set brace,compressed tab,P20,P06,0.0,-11.0,0.0,56,0.22,0
+Right fin,rigid,W04R,W02R W03R,1.9065,4.65,0.0,31,0.21975,0
+Right cassette,rigid,P18R H09R H10R,W02R W01R P16R P17R,0.0,0.0,18.0,25,0.21997,0
+Right servo into cassette,rigid,H09R H10R,P18R,0.0,0.0,-24.0,25,0.22,0
+Battery carriage,rigid,H05a H05b H05c P09 P10a P10b,P02 P01 P03 P04 H02b H03 P12 H04,0.0,0.0,39.0,25,0.21999,0
+Right outer panel,rigid,W02R H09R P18R,P17R P16R W01R,0,29.0,0.0,31,0.22,0
+Right wing,rigid,W01R W02R P16R P17R,P02 P12 P11 P14 P03 P04 G02 P13,0.0,152.0,0.0,39,0.22,0
+Main spar,rigid,P03,P02 P04 P09 H03 H04,0.0,135.0,0.0,9,0.22,0
+Rear key,rigid,P04,P02 P03 P09 H03 H04,0.0,120.0,0.0,9,0.22,0
+Motor plate,rigid,P15 H06a H06b H06c H06d H07,P14 W01R W01L,10.0,0.0,0.0,16,0.2028,0
+Tail cone,rigid,P14 P15,P02 P12 H04 W01R W01L,12.0,0.0,0.0,25,0.22,0
+Nose,rigid,P01 H01a H01b H01c H01d,P02 P07 H02a H02b P09,-10.0,0.0,0.0,25,0.22,0
+Battery into tray,rigid,H05a,P09 P10a P10b,0.0,0.0,10.0,11,0.22,0
+Hatch lock,compressed tab,P13,P11 P12 P02 W01R W01L P09,0.0,67.0,0.0,135,0.21999,0
+VTX shelf,rigid,P07 H02a H02b H02c,P02 P08 P01 P03 P04,0.0,0.0,30.0,17,0.2,0
+ESC shelf,rigid,P08 H03,P02 P07 P01 P03 P04,0.0,0.0,30.0,17,0.22,0
+Left wing,rigid,W01L W02L P16L P17L,P02 P12 P11 P14 P03 P04 G02 P13,0.0,-152.0,0.0,39,0.22,0
+Left fin,rigid,W04L,W02L W03L,1.9065,-4.65,0.0,31,0.21975,0
+Left cassette,rigid,P18L H09L H10L,W02L W01L P16L P17L,0.0,0.0,18.0,25,0.21997,0
+Left outer panel,rigid,W02L H09L P18L,P17L P16L W01L,0.0,-29.0,0.0,31,0.22,0
+Tube through centre,rigid,G02,P03 P02 P04 P09 H03 H04,0.0,289.0,0.0,124,0.22,0
+Right lead gauge,wire gauge,gauge R,P02 W01R W02R P18R P16R P17R P03 P04 G02,0,0,0,1,0.5,0
+Left lead gauge,wire gauge,gauge L,P02 W01L W02L P18L P16L P17L P03 P04 G02,0,0,0,1,0.5,0
