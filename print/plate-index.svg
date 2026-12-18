@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1050" viewBox="0 0 1280 1050" role="img" aria-labelledby="title description">
+<title id="title">Veyrwren 78 print plate index</title><desc id="description">Top-down envelopes on a 220 mm bed. Brims are not drawn.</desc>
+<rect width="1280" height="1050" fill="#f8fafb"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#102e42">
+<g transform="translate(44 18)">
+<text y="22" font-size="21" font-weight="700">T00</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="50.1,163.0 50.1,139.0 57.9,139.0 57.9,163.0 50.1,163.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>G11 Box spar sample</title></polygon>
+<polygon points="85.7,153.0 85.7,135.0 90.3,135.0 90.3,153.0 85.7,153.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>G12 Rear key sample</title></polygon>
+<polygon points="126.1,165.3 120.1,164.7 120.1,121.3 126.1,120.7 131.9,120.7 131.9,165.3 126.1,165.3" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>G14 Skid receiver sample</title></polygon>
+<polygon points="159.6,156.2 154.0,150.4 154.0,146.8 159.0,145.8 174.0,145.8 178.0,146.8 178.0,150.4 173.4,156.2 159.6,156.2" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>G15 Right T head sample</title></polygon>
+<polygon points="164.9,125.3 161.7,124.9 160.5,123.6 160.5,116.1 161.0,115.3 162.4,114.7 170.3,114.9 171.5,116.1 171.7,117.0 171.5,123.6 170.3,124.9 164.9,125.3" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>G16 Brace socket sample</title></polygon>
+<polygon points="42.9,80.2 35.9,79.4 33.6,78.8 33.6,73.2 35.9,72.6 42.9,71.8 95.1,71.8 102.1,72.6 104.3,73.2 104.3,78.8 102.1,79.4 95.1,80.2 42.9,80.2" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P20 Skid cross brace</title></polygon>
+<polygon points="128.1,79.9 127.3,79.6 126.9,78.7 126.9,73.3 127.3,72.4 128.1,72.1 177.1,74.6 177.1,77.4 174.8,78.0 128.1,79.9" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P21 Skid retaining pin</title></polygon>
+</g>
+<text y="314" font-size="16">6 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 05 min</text>
+</g>
+<g transform="translate(359 18)">
+<text y="22" font-size="21" font-weight="700">T01</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.24 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="61.1,140.0 59.2,139.7 57.4,139.0 47.6,131.7 47.6,88.3 57.4,81.0 59.2,80.3 61.1,80.0 82.4,80.0 82.4,140.0 61.1,140.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P02 Fuselage and four T slots</title></polygon>
+<polygon points="121.2,140.0 119.7,138.9 119.7,81.1 121.2,80.0 171.6,80.0 173.8,80.3 175.9,81.2 177.8,82.6 179.2,84.5 180.0,86.7 180.3,89.0 180.3,131.0 180.0,133.3 179.2,135.5 177.8,137.4 175.9,138.8 173.8,139.7 171.6,140.0 121.2,140.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P11 Sliding service hatch</title></polygon>
+</g>
+<text y="314" font-size="16">15 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">4 h 36 min</text>
+</g>
+<g transform="translate(674 18)">
+<text y="22" font-size="21" font-weight="700">T02</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="16.5,210.0 14.6,209.7 12.8,209.0 11.2,207.8 10.0,206.2 9.3,204.4 9.0,202.5 9.0,157.5 9.3,155.6 10.0,153.8 11.2,152.2 12.8,151.0 14.6,150.3 16.5,150.0 47.5,150.0 49.4,150.3 51.2,151.0 52.8,152.2 54.0,153.8 54.7,155.6 55.0,157.5 55.0,202.5 54.7,204.4 54.0,206.2 52.8,207.8 51.2,209.0 49.4,209.7 47.5,210.0 16.5,210.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P01 Camera fork and nose guard</title></polygon>
+<polygon points="76.6,210.0 74.9,209.8 73.3,209.1 71.9,208.1 70.9,206.7 70.2,205.1 70.0,203.4 70.0,156.6 70.2,154.9 70.9,153.3 71.9,151.9 73.3,150.9 74.9,150.2 76.6,150.0 99.4,150.0 101.1,150.2 102.7,150.9 104.0,151.9 105.1,153.3 105.8,154.9 108.0,169.0 108.0,191.0 105.8,205.1 105.1,206.7 104.0,208.1 102.7,209.1 101.1,209.8 99.4,210.0 76.6,210.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P14 Vented tail cone</title></polygon>
+<polygon points="126.7,210.0 123.8,208.9 123.8,151.1 126.7,150.0 134.9,150.0 136.8,150.3 138.6,151.1 140.1,152.3 141.3,154.0 142.0,155.9 142.2,158.0 142.2,202.0 142.0,204.1 141.3,206.0 140.1,207.7 138.6,208.9 136.8,209.7 134.9,210.0 126.7,210.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P12 Receiver hatch and antenna exit</title></polygon>
+<polygon points="171.5,199.0 169.4,198.7 167.5,197.9 165.8,196.7 164.6,195.0 163.8,193.1 163.5,191.0 163.5,169.0 163.8,166.9 164.6,165.0 165.8,163.3 167.5,162.1 169.4,161.3 171.5,161.0 192.5,161.0 194.6,161.3 196.5,162.1 198.2,163.3 199.4,165.0 200.2,166.9 200.5,169.0 200.5,191.0 200.2,193.1 199.4,195.0 198.2,196.7 196.5,197.9 194.6,198.7 192.5,199.0 171.5,199.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P15 Cross-pattern firewall</title></polygon>
+<polygon points="10.3,133.3 10.3,93.0 29.0,72.7 47.7,93.0 47.7,133.3 10.3,133.3" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P18L Servo cassette left</title></polygon>
+<polygon points="85.0,133.3 66.3,113.0 66.3,72.7 103.7,72.7 103.7,113.0 85.0,133.3" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P18R Servo cassette right</title></polygon>
+<polygon points="124.1,130.4 122.8,130.1 121.6,129.4 120.9,128.2 120.6,126.9 120.6,93.1 120.9,91.8 121.6,90.6 122.8,89.9 124.1,89.6 157.9,89.6 159.2,89.9 160.4,90.6 161.1,91.8 161.4,93.1 161.4,126.9 161.1,128.2 160.4,129.4 159.2,130.1 157.9,130.4 124.1,130.4" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P07 Dual-pattern analog VTX tray</title></polygon>
+<polygon points="181.2,123.0 179.6,122.4 179.0,120.8 179.2,80.4 179.6,79.6 181.2,79.0 201.6,79.2 202.4,79.6 203.0,81.2 202.8,121.6 201.6,122.8 200.8,123.0 181.2,123.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P08 Ventilated ESC bridge</title></polygon>
+<polygon points="64.9,50.7 48.9,49.3 41.1,37.4 41.4,33.0 41.8,32.1 43.0,31.3 44.3,31.7 64.9,49.4 64.9,50.7" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P19L Control horn left</title></polygon>
+<polygon points="89.2,50.7 88.2,50.3 87.5,49.4 87.1,44.6 94.9,32.7 110.9,31.3 110.9,32.6 90.3,50.3 89.2,50.7" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P19R Control horn right</title></polygon>
+<polygon points="143.0,57.0 143.0,25.0 147.0,25.0 147.0,57.0 143.0,57.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P10a Long battery front stop</title></polygon>
+<polygon points="171.0,57.0 171.0,25.0 175.0,25.0 175.0,57.0 171.0,57.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P10b Long battery rear stop</title></polygon>
+</g>
+<text y="314" font-size="16">7 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">3 h 36 min</text>
+</g>
+<g transform="translate(989 18)">
+<text y="22" font-size="21" font-weight="700">T03</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="9.1,212.0 9.1,8.0 16.9,8.0 16.9,212.0 9.1,212.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P03 Through box spar</title></polygon>
+<polygon points="26.4,188.0 26.4,32.0 30.6,32.0 30.6,188.0 26.4,188.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P04 Rear anti-rotation key</title></polygon>
+<polygon points="65.9,193.2 58.9,192.4 56.6,191.8 56.6,186.2 58.9,185.6 65.9,184.8 118.1,184.8 125.1,185.6 127.3,186.2 127.3,191.8 125.1,192.4 118.1,193.2 65.9,193.2" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P20 Skid cross brace</title></polygon>
+<polygon points="145.1,192.9 144.3,192.6 143.9,191.7 143.9,186.3 144.3,185.4 145.1,185.1 194.1,187.6 194.1,190.4 191.8,191.0 145.1,192.9" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P21 Skid retaining pin</title></polygon>
+<polygon points="41.7,154.0 40.2,153.4 39.6,151.9 39.6,112.1 40.2,110.6 40.9,110.2 205.3,110.0 206.8,110.6 207.2,111.3 207.4,151.9 206.8,153.4 206.1,153.8 41.7,154.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P09 Battery rail</title></polygon>
+<polygon points="54.5,87.5 54.5,80.5 103.5,80.5 103.5,87.5 54.5,87.5" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P16L Front splice key left</title></polygon>
+<polygon points="130.5,87.5 130.5,80.5 179.5,80.5 179.5,87.5 130.5,87.5" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P16R Front splice key right</title></polygon>
+<polygon points="61.0,64.3 61.0,59.7 97.0,59.7 97.0,64.3 61.0,64.3" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P17L Rear splice key left</title></polygon>
+<polygon points="137.0,64.3 137.0,59.7 173.0,59.7 173.0,64.3 137.0,64.3" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P17R Rear splice key right</title></polygon>
+<polygon points="76.7,38.2 76.7,29.8 140.9,32.0 143.3,32.5 143.3,35.5 76.7,38.2" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P13 Flexible hatch pin</title></polygon>
+</g>
+<text y="314" font-size="16">3 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">2 h 33 min</text>
+</g>
+<g transform="translate(44 368)">
+<text y="22" font-size="21" font-weight="700">T04</text>
+<text x="253" y="22" text-anchor="end" font-size="16">LW-PLA / 0.24 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="15.0,176.0 13.9,175.5 13.4,174.6 13.3,172.6 13.7,170.2 16.0,164.3 19.0,159.1 23.0,153.5 30.0,145.1 37.7,137.0 46.0,129.1 57.7,118.8 109.2,75.9 184.0,20.0 184.7,20.8 180.0,25.6 112.2,93.5 84.6,120.3 53.3,149.1 38.6,161.8 29.9,168.4 24.3,172.0 18.5,175.0 15.0,176.0" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W01R Inboard panel right</title></polygon>
+<polygon points="37.8,199.3 35.4,198.7 34.7,198.1 34.6,197.2 35.9,193.9 37.9,190.8 41.5,185.9 46.1,180.6 51.2,175.2 59.5,167.3 97.2,133.9 118.9,115.7 206.7,44.7 207.4,45.5 146.3,111.7 134.5,123.5 87.4,168.7 72.8,181.1 63.8,187.7 57.8,191.7 51.8,195.0 46.3,197.5 41.8,198.9 37.8,199.3" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W01L Inboard panel left</title></polygon>
+</g>
+<text y="314" font-size="16">5 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">6 h 27 min</text>
+</g>
+<g transform="translate(359 368)">
+<text y="22" font-size="21" font-weight="700">T05</text>
+<text x="253" y="22" text-anchor="end" font-size="16">LW-PLA / 0.24 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="71.6,142.4 61.8,142.3 52.1,141.8 42.7,140.8 33.8,139.2 28.4,137.7 22.5,135.1 19.3,132.6 18.7,131.7 18.5,130.6 19.3,129.7 21.6,128.7 29.7,126.8 41.8,125.8 54.9,125.6 136.9,127.1 157.1,128.3 201.6,131.7 201.6,136.1 176.5,138.6 159.2,139.6 71.6,142.4" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W02R Outboard panel right</title></polygon>
+<polygon points="51.5,94.5 38.6,94.1 29.7,93.2 21.6,91.3 18.9,90.0 18.4,89.1 19.3,87.4 22.5,84.9 26.1,83.2 31.0,81.6 36.6,80.2 45.8,78.8 61.8,77.7 78.2,77.7 161.6,80.5 179.0,81.6 201.6,83.9 201.6,88.3 154.5,91.9 131.9,93.1 51.5,94.5" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W02L Outboard panel left</title></polygon>
+</g>
+<text y="314" font-size="16">6 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">4 h 48 min</text>
+</g>
+<g transform="translate(674 368)">
+<text y="22" font-size="21" font-weight="700">T06</text>
+<text x="253" y="22" text-anchor="end" font-size="16">LW-PLA / 0.24 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="113.7,139.9 61.5,139.6 64.4,134.1 115.8,135.8 142.4,137.7 142.4,138.7 113.7,139.9" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W03R Ribbed elevon right</title></polygon>
+<polygon points="80.4,85.9 77.5,80.4 129.7,80.1 158.4,81.3 158.4,82.3 131.8,84.2 80.4,85.9" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W03L Ribbed elevon left</title></polygon>
+</g>
+<text y="314" font-size="16">14 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 28 min</text>
+</g>
+<g transform="translate(989 368)">
+<text y="22" font-size="21" font-weight="700">T07</text>
+<text x="253" y="22" text-anchor="end" font-size="16">LW-PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="59.8,211.2 52.8,211.0 46.4,210.3 41.7,209.1 40.4,208.4 40.0,207.8 40.4,206.8 41.5,205.6 138.6,118.1 147.4,114.8 177.4,114.8 180.0,116.5 178.2,196.6 177.4,200.4 136.8,206.4 82.2,210.4 59.8,211.2" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W04R Vertical tip fin right</title></polygon>
+<polygon points="147.4,105.2 138.6,101.9 41.5,14.4 40.2,12.9 40.2,11.8 41.7,10.9 44.6,10.0 52.8,9.0 64.7,8.8 79.7,9.4 136.8,13.6 177.4,19.6 178.2,23.4 180.0,103.5 177.4,105.2 147.4,105.2" fill="#fab998" stroke="#133d52" stroke-width=".8"><title>W04L Vertical tip fin left</title></polygon>
+</g>
+<text y="314" font-size="16">0 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 02 min</text>
+</g>
+<g transform="translate(44 718)">
+<text y="22" font-size="21" font-weight="700">T08</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="57.7,189.8 47.5,188.2 43.1,186.3 38.5,183.8 31.2,177.9 24.6,169.3 6.9,133.5 6.7,132.9 6.7,130.0 23.3,124.2 165.1,124.2 171.7,130.0 212.9,182.1 213.3,183.2 213.2,185.0 209.8,189.0 207.3,189.8 57.7,189.8" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P05 Low skid left</title></polygon>
+<polygon points="23.3,95.8 6.7,90.0 6.7,87.1 6.9,86.5 24.9,50.2 31.2,42.1 38.0,36.6 43.1,33.7 47.5,31.8 57.7,30.2 207.3,30.2 209.8,31.0 213.2,35.0 213.3,36.8 212.9,37.9 171.7,90.0 165.1,95.8 23.3,95.8" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>P06 Low skid right</title></polygon>
+</g>
+<text y="314" font-size="16">3 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 22 min</text>
+</g>
+<g transform="translate(359 718)">
+<text y="22" font-size="21" font-weight="700">T08B</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="57.7,202.4 47.5,200.8 43.1,199.0 38.5,196.5 31.2,190.6 24.9,182.6 6.9,129.0 6.7,128.2 6.7,125.4 23.3,119.5 165.1,119.5 171.7,125.4 213.2,195.2 213.3,195.9 213.2,197.8 212.9,198.3 209.8,201.6 207.3,202.4 57.7,202.4" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>A30L Tall skid left</title></polygon>
+<polygon points="23.3,100.5 6.7,94.6 6.7,91.8 24.6,37.9 31.2,29.4 38.5,23.5 43.1,21.0 47.5,19.2 57.7,17.6 207.3,17.6 209.8,18.4 213.2,22.2 213.2,24.8 171.7,94.6 165.1,100.5 23.3,100.5" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>A30R Tall skid right</title></polygon>
+</g>
+<text y="314" font-size="16">3 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 36 min</text>
+</g>
+<g transform="translate(674 718)">
+<text y="22" font-size="21" font-weight="700">PT-A</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.24 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="81.2,140.0 79.7,138.9 79.7,81.1 81.2,80.0 131.6,80.0 133.8,80.3 135.9,81.2 137.8,82.6 139.2,84.5 140.0,86.7 140.3,89.0 140.3,131.0 140.0,133.3 139.2,135.5 137.8,137.4 135.9,138.8 133.8,139.7 131.6,140.0 81.2,140.0" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>PT01 Reinforced service hatch</title></polygon>
+</g>
+<text y="314" font-size="16">15 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 32 min</text>
+</g>
+<g transform="translate(989 718)">
+<text y="22" font-size="21" font-weight="700">PT-B</text>
+<text x="253" y="22" text-anchor="end" font-size="16">PLA / 0.20 mm</text>
+<g transform="translate(0 36) scale(1.15)">
+<rect width="220" height="220" fill="#e8f0f3" stroke="#8cadbb"/>
+<path d="M20 0v220M0 20h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M40 0v220M0 40h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M60 0v220M0 60h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M80 0v220M0 80h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M100 0v220M0 100h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M120 0v220M0 120h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M140 0v220M0 140h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M160 0v220M0 160h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M180 0v220M0 180h220" stroke="#d0e0e6" stroke-width=".5"/>
+<path d="M200 0v220M0 200h220" stroke="#d0e0e6" stroke-width=".5"/>
+<polygon points="45.2,163.2 43.9,162.9 42.8,162.2 42.1,161.1 41.8,159.8 41.8,134.2 42.1,132.9 42.8,131.8 43.9,131.1 45.2,130.8 84.8,130.8 86.1,131.1 87.2,131.8 87.9,132.9 88.2,134.2 88.2,159.8 87.9,161.1 87.2,162.2 86.1,162.9 84.8,163.2 45.2,163.2" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>PT02 Pan servo mount</title></polygon>
+<polygon points="138.0,164.1 124.9,146.2 124.9,131.8 126.8,129.9 158.6,129.9 162.0,132.4 165.1,161.6 162.9,164.1 138.0,164.1" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>PT03 Pan platform and tilt mount</title></polygon>
+<polygon points="56.3,83.1 56.3,58.9 83.7,58.9 83.7,61.3 66.4,83.1 56.3,83.1" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>PT04 Camera cradle</title></polygon>
+<polygon points="136.1,80.5 135.1,80.3 134.2,79.8 133.7,78.9 133.5,77.9 133.5,64.1 133.7,63.1 134.2,62.2 135.1,61.7 136.1,61.5 149.9,61.5 150.9,61.7 151.8,62.2 152.3,63.1 152.5,64.1 152.5,77.9 152.3,78.9 151.8,79.8 150.9,80.3 149.9,80.5 136.1,80.5" fill="#87c3cb" stroke="#133d52" stroke-width=".8"><title>PT05 Vented nose blank</title></polygon>
+</g>
+<text y="314" font-size="16">4 mm brim</text>
+<text x="253" y="314" font-size="16" text-anchor="end">1 h 21 min</text>
+</g>
+</g></svg>
